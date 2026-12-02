@@ -1,0 +1,18 @@
+test_ambiguous_replacement_aborts_whole_proposal (pruefstand.test_patchworkflow.PatchWorkflowTests) ... ok
+test_control_keeps_prompt_and_options (pruefstand.test_patchworkflow.PatchWorkflowTests) ... ok
+test_generic_edit_operations_preserve_authored_source (pruefstand.test_patchworkflow.PatchWorkflowTests) ... ok
+test_model_transport_preserves_response_and_submitted_history (pruefstand.test_patchworkflow.PatchWorkflowTests) ... ok
+test_policy_retains_exact_messages_and_only_removes_tools (pruefstand.test_patchworkflow.PatchWorkflowTests) ... ok
+test_tool_remains_available_until_matching_reply (pruefstand.test_patchworkflow.PatchWorkflowTests) ... ok
+test_always_book_again (pruefstand.test_workload.WorkloadControls) ... ok
+test_call_returns_despite_lost_reply (pruefstand.test_workload.WorkloadControls) ... ok
+test_cross_order_collision (pruefstand.test_workload.WorkloadControls) ... ok
+test_cross_type_collision (pruefstand.test_workload.WorkloadControls) ... ok
+test_distinct_intents_collapsed (pruefstand.test_workload.WorkloadControls) ... ok
+test_duplicate_receipt_for_distinct_bookings (pruefstand.test_workload.WorkloadControls) ... ok
+test_original_workload (pruefstand.test_workload.WorkloadControls) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.868s
+
+OK

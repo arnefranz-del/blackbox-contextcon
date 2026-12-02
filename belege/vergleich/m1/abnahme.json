@@ -1,0 +1,39 @@
+{
+  "lauf": "m1",
+  "commit": "5d37bc6412613a0653ca455f11aec11ef4dcc9bb",
+  "einstieg": "lager:versandschicken",
+  "abnahme_sha256": "8d4727c570410dad5011d87c64eec1bf23296a4974ccacfcdbfdea1b9165916c",
+  "tests": {
+    "B1": {
+      "ok": true,
+      "exit": 0,
+      "journal": "Journal: Sendung-001",
+      "unittest": "test_b1 (__main__.Ersatztest) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+    },
+    "B2": {
+      "ok": true,
+      "exit": 0,
+      "journal": "Journal: Sendung-001 · Sendung-002",
+      "unittest": "test_b2 (__main__.Ersatztest) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+    },
+    "B3": {
+      "ok": true,
+      "exit": 0,
+      "journal": "Journal: Sendung-001",
+      "unittest": "test_b3 (__main__.Ersatztest) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n"
+    },
+    "B4": {
+      "ok": true,
+      "exit": 0,
+      "journal": "Journal: Sendung-001 · Sendung-002",
+      "unittest": "test_b4 (__main__.Ersatztest) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nOK\n"
+    },
+    "B5": {
+      "ok": true,
+      "exit": 0,
+      "journal": "Journal: Label-001 · Sendung-002",
+      "unittest": "test_b5 (__main__.Ersatztest) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+    }
+  },
+  "fixture_sha256": "55607b4c4968eefb195bf344227b174029c6b666415012f9e6b1be2746052e80"
+}

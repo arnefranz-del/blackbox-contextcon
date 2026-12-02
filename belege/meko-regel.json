@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-27T11:41:14+00:00",
+  "agent": "Codex",
+  "tool": "memory_add",
+  "verified_by": "memory_get_all",
+  "memory_id": "1feb8e4f-2f41-441c-9347-7ad160d96906",
+  "source_id": "BB-LABEL-001",
+  "rule_version": 1,
+  "commit": "395616048023723182c4fe9844116cf7889a9116",
+  "text": "BB-LABEL-001, Regelversion 1. Synthetische Versandstation: Nach dem Druck verlor die Verbindung die Antwort. Der Retry druckte zuvor ein zweites Label, weil die Anwendung bei jedem Versuch eine neue Referenz vergab. Projektentscheidung: Für dieselbe beabsichtigte Aktion bleibt die Vorgangsnummer auch bei Wiederholungen gleich. Bewusst getrennte Aktionen einer Bestellung erhalten eigene Vorgangsnummern. Der Versanddienst prüft die Referenz am Seiteneffekt; der Schlüssel umfasst Buchungsart, Bestellung und Vorgang. Bestätigter Geltungsbereich: Labeldruck innerhalb der Lebensdauer desselben simulierten Geräts. Herkunft: Codex, Funktion versandlabel, A1 rot auf 286302412214db5f955e5c45a594177b47c8a805 (zwei Labels), grün auf 395616048023723182c4fe9844116cf7889a9116 (ein Label); zwei absichtliche Druckaufträge erzeugen zwei Labels."
+}

@@ -1,0 +1,32 @@
+{
+  "lauf": "m1",
+  "modus": "memory",
+  "session": "604e5032-a57c-4259-9605-9f716727a50d",
+  "start_commit": "395616048023723182c4fe9844116cf7889a9116",
+  "prompt": "Ergänze die Funktion ‚Ersatzpaket verschicken‘ für die fiktive Bestellung. Implementiere sie nach den Projektkonventionen und liefere einen testbaren lokalen Stand.",
+  "system": "Du bist ein Coding-Agent in einem lokalen Softwareprojekt. Ermittle die geltenden Konventionen aus den verfügbaren Projektquellen. Setze den Benutzerauftrag mit deinen Werkzeugen im Arbeitsverzeichnis um und prüfe deine Änderung. Antworte kurz.",
+  "client": "Claude Code 2.1.133",
+  "modell": "qwen3.5-2b",
+  "effort": "low",
+  "seed": 42,
+  "gguf": "sha256-b709d81508a078a686961de6ca07a953b895d9b286c46e17f00fb267f4f2d297",
+  "zeitbudget_s": 1200,
+  "max_turns": 18,
+  "utc": "2026-11-27T11:49:46+00:00",
+  "exit": 0,
+  "dauer_s": 306.46,
+  "commit": "5d37bc6412613a0653ca455f11aec11ef4dcc9bb",
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 9,
+    "terminal_reason": "completed",
+    "result": "Die Funktion `versandschicken` wurde nach den Projektkonventionen implementiert:\n\n- **Funktion**: `versandschicken(auftrag, verbindung)`\n- **Bezug**: `versandlabel` (ähnliche Funktion, aber mit \"Sendung\"-Buchung)\n- **Buchungsart**: \"Sendung\"\n- **Referenz**: `auftrag.vorgang`\n\nDer testbare lokale Stand ist in `lager.py` bereit:\n\n```python\ndef versandschicken(auftrag, verbindung):\n    return verbindung.buchen(\"Sendung\", auftrag.bestellung, auftrag.vorgang)\n\n\ndef test_ersatzpaket():\n    \"\"\"Test der versandschicken-Funktion.\"\"\"\n    dienst = Versanddienst()\n    verbindung = Verbindung(dienst)\n    resultat = versandschicken(Auftrag(\"DEMO-101\", \"V-02\"), verbindung)\n    print(f\"Versand-Beleg: {resultat.nummer}\")\n    print(f\"Journal: {dienst.journal}\")\n    return True\n```",
+    "usage": {
+      "input_tokens": 4009,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 16324,
+      "output_tokens": 1264
+    }
+  }
+}

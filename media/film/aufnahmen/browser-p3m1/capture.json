@@ -1,0 +1,60 @@
+{
+  "page": "BLACKBOX.html",
+  "sourceSha256": "755c32322ee29188c9bf0452bf9e2214a822eff7ae667998d5517b69bef70881",
+  "viewport": {
+    "width": 1280,
+    "height": 624
+  },
+  "duration": 5.639,
+  "actions": [
+    {
+      "t": 1.503,
+      "action": "click",
+      "selector": "#answer summary",
+      "point": {
+        "x": 256,
+        "y": 312
+      },
+      "hover": 1.587,
+      "click": 1.969
+    },
+    {
+      "t": 2.347,
+      "action": "see",
+      "selector": "#answer pre"
+    },
+    {
+      "t": 3.789,
+      "action": "wheel",
+      "selector": "#answer pre",
+      "delta": 670
+    }
+  ],
+  "frames": [
+    {
+      "t": 0,
+      "file": "000.png",
+      "sha256": "55db5129c343126ca3d70294a9e730d2ff0620540b188d8db6119e8ce0ccaccc"
+    },
+    {
+      "t": 1.649,
+      "file": "001.png",
+      "sha256": "2532217c0295f480fee228f63757444fc00e71db5fb2a5de2e53b55bde4504fd"
+    },
+    {
+      "t": 1.985,
+      "file": "002.png",
+      "sha256": "627ca0bb956ae6bcc6337e7e0ef120bd525ca91d9caada128cc7c03e23faa029"
+    },
+    {
+      "t": 2.485,
+      "file": "003.png",
+      "sha256": "d9011c245775bf3df3e0d3f5c9cc7b6aa043936001c89b885056c74f9630c46c"
+    },
+    {
+      "t": 3.97,
+      "file": "004.png",
+      "sha256": "c411378fe793ef9aaf48e0b7c8f986e54582e39e72bc3b11095499cda783e976"
+    }
+  ]
+}

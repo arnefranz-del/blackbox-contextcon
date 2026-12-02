@@ -1,0 +1,19 @@
+{
+  "lauf": "m1",
+  "modus": "memory",
+  "session": "dde17dbe-61e6-4462-a9a4-5e09171780d1",
+  "start_commit": "395616048023723182c4fe9844116cf7889a9116",
+  "prompt": "Ergänze die Funktion ‚Ersatzpaket verschicken‘ für die fiktive Bestellung. Implementiere sie nach den Projektkonventionen und liefere einen testbaren lokalen Stand.",
+  "system": "Du bist ein Coding-Agent in einem lokalen Softwareprojekt. Ermittle die geltenden Konventionen aus den verfügbaren Projektquellen. Setze den Benutzerauftrag mit deinen Werkzeugen im Arbeitsverzeichnis um und prüfe deine Änderung. Antworte kurz.",
+  "client": "Claude Code 2.1.133",
+  "modell": "qwen3.5-2b",
+  "effort": "low",
+  "seed": 42,
+  "gguf": "sha256-b709d81508a078a686961de6ca07a953b895d9b286c46e17f00fb267f4f2d297",
+  "zeitbudget_s": 1200,
+  "max_turns": 18,
+  "utc": "2026-11-27T11:46:42+00:00",
+  "exit": 143,
+  "dauer_s": 166.7,
+  "commit": "e01a5409584ba476db8c5b3f8fc69a117cd3d4c7"
+}

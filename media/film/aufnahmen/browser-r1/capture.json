@@ -1,0 +1,49 @@
+{
+  "page": "BLACKBOX.html",
+  "sourceSha256": "755c32322ee29188c9bf0452bf9e2214a822eff7ae667998d5517b69bef70881",
+  "viewport": {
+    "width": 1280,
+    "height": 624
+  },
+  "duration": 4.178,
+  "actions": [
+    {
+      "t": 1.4,
+      "action": "click",
+      "selector": "#diff summary",
+      "point": {
+        "x": 256,
+        "y": 312
+      },
+      "hover": 1.455,
+      "click": 1.836
+    },
+    {
+      "t": 2.21,
+      "action": "see",
+      "selector": "#diff pre"
+    }
+  ],
+  "frames": [
+    {
+      "t": 0,
+      "file": "000.png",
+      "sha256": "081358df61d07f0d6c13b9b31f2773f413a5aa26872725be7c0b8d9a9f360dbb"
+    },
+    {
+      "t": 1.49,
+      "file": "001.png",
+      "sha256": "70b587697f7ad5ad7edb4f70bbbc80c564d8ceadc86a943fbcccced76dfb1958"
+    },
+    {
+      "t": 1.848,
+      "file": "002.png",
+      "sha256": "e6dda0c4fa77d80cff7a0251c6902bdc59b87e309ff79d7393142e6c8d9c7339"
+    },
+    {
+      "t": 2.34,
+      "file": "003.png",
+      "sha256": "b228022d9e24aa98680e92fed4d68e5939666020eafc8620547af41054bb5dbf"
+    }
+  ]
+}

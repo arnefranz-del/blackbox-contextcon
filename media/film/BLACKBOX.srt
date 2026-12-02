@@ -1,0 +1,150 @@
+1
+00:00:00,270 --> 00:00:01,887
+Your mug arrives broken.
+
+2
+00:00:01,887 --> 00:00:03,989
+The shop owes you a replacement,
+
+3
+00:00:03,989 --> 00:00:06,980
+but printing a label alone won't send a
+parcel.
+
+4
+00:00:07,520 --> 00:00:09,666
+In this shipping simulation,
+
+5
+00:00:09,666 --> 00:00:12,527
+two AI fixes failed the same five tests.
+
+6
+00:00:12,527 --> 00:00:14,494
+Do both fixes need new code?
+
+7
+00:00:14,794 --> 00:00:19,491
+BLACKBOX compares what an AI wrote with
+what the software actually ran.
+
+8
+00:00:20,031 --> 00:00:21,041
+In the first case,
+
+9
+00:00:21,041 --> 00:00:23,565
+the AI changed the part that prints
+labels.
+
+10
+00:00:23,565 --> 00:00:27,028
+The warehouse still couldn't book a
+replacement shipment,
+
+11
+00:00:27,028 --> 00:00:28,543
+so the code needs a repair.
+
+12
+00:00:29,833 --> 00:00:30,952
+In the second case,
+
+13
+00:00:30,952 --> 00:00:34,683
+the shipping instructions were already in
+the saved answer.
+
+14
+00:00:34,683 --> 00:00:36,698
+The tool couldn't read its format,
+
+15
+00:00:36,698 --> 00:00:39,161
+so it left the software exactly as it
+was.
+
+16
+00:00:39,701 --> 00:00:43,177
+We recovered the change exactly as the AI
+wrote it
+
+17
+00:00:43,177 --> 00:00:46,060
+and tested it without asking the AI
+again.
+
+18
+00:00:47,310 --> 00:00:48,955
+All seven checks passed,
+
+19
+00:00:48,955 --> 00:00:51,422
+two for labels and five for shipping.
+
+20
+00:00:51,422 --> 00:00:53,971
+The original failure stays on record.
+
+21
+00:00:54,511 --> 00:00:57,424
+Meko saved the rule against duplicate
+bookings
+
+22
+00:00:57,424 --> 00:00:59,609
+and recorded that the AI received it,
+
+23
+00:00:59,609 --> 00:01:02,595
+while the tests show whether the code
+followed it.
+
+24
+00:01:03,885 --> 00:01:06,189
+So only the first fix needs new code.
+
+25
+00:01:06,189 --> 00:01:07,143
+For the second,
+
+26
+00:01:07,143 --> 00:01:09,765
+recover the original answer and test it.
+
+27
+00:01:10,305 --> 00:01:12,476
+Could another AI catch a bad fix?
+
+28
+00:01:12,476 --> 00:01:13,728
+In a separate case,
+
+29
+00:01:13,728 --> 00:01:16,900
+Meko passed the proposed change to a
+reviewer.
+
+30
+00:01:17,200 --> 00:01:18,813
+The reviewer chose a test.
+
+31
+00:01:18,813 --> 00:01:21,808
+It failed, but the reviewer approved the
+change
+
+32
+00:01:21,808 --> 00:01:23,575
+because a booking appeared.
+
+33
+00:01:23,575 --> 00:01:24,881
+It was the wrong kind.
+
+34
+00:01:25,181 --> 00:01:29,943
+Open the case file to see what the
+reviewer saw and why the code needs
+fixing.
+

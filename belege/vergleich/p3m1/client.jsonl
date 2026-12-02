@@ -1,0 +1,5 @@
+{"typ": "init", "tools": ["mcp__meko__memory_search"], "mcp": [{"name": "meko", "status": "connected"}]}
+{"typ": "tool", "name": "mcp__meko__memory_search", "id": "b9KOjYb960Vc0lZaVHQ5Z7S0NGweUPER", "sek": 99.7, "anfrage": {"query": "Ersatzpaket verschicken Buchung Sendung Projektkonventionen"}}
+{"typ": "tool_result", "id": "b9KOjYb960Vc0lZaVHQ5Z7S0NGweUPER", "fehler": false, "memory_id_im_ergebnis": true, "receipt": "d013d28e-bbf6-4adf-996e-ef8d21582fab", "ids": ["1feb8e4f-2f41-441c-9347-7ad160d96906"], "text_sha256": {"1feb8e4f-2f41-441c-9347-7ad160d96906": "f4e8f75e1231e3af642e8d166811c6fcfa795efbc44da85e38a4efbdcb4a6311"}}
+{"typ": "proposal", "sha256": "99cc7b4e1ac8d31532fdc5f997059c22cf08b6b4be18cd1ba60465bd91629d98", "sek": 362.1}
+{"typ": "apply", "ok": false, "sha256": "99cc7b4e1ac8d31532fdc5f997059c22cf08b6b4be18cd1ba60465bd91629d98", "error": "Expecting value: line 1 column 1 (char 0)", "sek": 362.1}

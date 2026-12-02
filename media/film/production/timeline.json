@@ -1,0 +1,122 @@
+[
+  {
+    "id": "parcel",
+    "chapter": "A replacement is due",
+    "source": "illustration",
+    "start": 0.0,
+    "end": 7.519541666666667,
+    "speech": [
+      {
+        "start": 0.27,
+        "end": 6.979541666666667
+      }
+    ]
+  },
+  {
+    "id": "question",
+    "chapter": "Do both fixes need new code?",
+    "source": "browser-opening",
+    "start": 7.519541666666667,
+    "end": 20.03075,
+    "speech": [
+      {
+        "start": 7.519541666666667,
+        "end": 14.494458333333334
+      },
+      {
+        "start": 14.794458333333333,
+        "end": 19.49075
+      }
+    ]
+  },
+  {
+    "id": "r1",
+    "chapter": "The label printer changed",
+    "source": "browser-r1",
+    "start": 20.03075,
+    "end": 29.832833333333333,
+    "speech": [
+      {
+        "start": 20.03075,
+        "end": 28.542833333333334
+      }
+    ]
+  },
+  {
+    "id": "p3m1",
+    "chapter": "The answer was already there",
+    "source": "browser-p3m1",
+    "start": 29.832833333333333,
+    "end": 39.700916666666664,
+    "speech": [
+      {
+        "start": 29.832833333333333,
+        "end": 39.160916666666665
+      }
+    ]
+  },
+  {
+    "id": "run",
+    "chapter": "Test the saved change",
+    "source": "terminal-recovery",
+    "start": 39.700916666666664,
+    "end": 54.511,
+    "speech": [
+      {
+        "start": 39.700916666666664,
+        "end": 46.06045833333334
+      },
+      {
+        "start": 47.31045833333334,
+        "end": 53.971
+      }
+    ]
+  },
+  {
+    "id": "receipt",
+    "chapter": "What the receipt proves",
+    "source": "browser-context",
+    "start": 54.511,
+    "end": 63.885,
+    "speech": [
+      {
+        "start": 54.511,
+        "end": 62.595
+      }
+    ]
+  },
+  {
+    "id": "close",
+    "chapter": "Decide what to do",
+    "source": "comparison",
+    "start": 63.885,
+    "end": 70.305375,
+    "speech": [
+      {
+        "start": 63.885,
+        "end": 69.765375
+      }
+    ]
+  },
+  {
+    "id": "reviewer",
+    "chapter": "Would you trust this approval?",
+    "source": "recorded A51 model decisions",
+    "start": 70.305375,
+    "end": 90.93304166666667,
+    "speech": [
+      {
+        "start": 70.305375,
+        "end": 76.89970833333334
+      },
+      {
+        "start": 77.19970833333333,
+        "end": 84.88070833333333
+      },
+      {
+        "start": 85.18070833333333,
+        "end": 89.94304166666667
+      }
+    ]
+  }
+]

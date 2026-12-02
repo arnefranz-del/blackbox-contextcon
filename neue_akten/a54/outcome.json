@@ -1,0 +1,108 @@
+{
+  "original": {
+    "status": "passed",
+    "tree": "067a7feec80738c7ac3e05b087d03b05562b0cbe",
+    "parser": {
+      "accepted": true,
+      "reason": null,
+      "source_sha256": "0492885d2ef876860de1fbc6da495814d3831aae4b49358787584e6dc516b9db"
+    },
+    "tests": {
+      "basic": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "error": null
+      },
+      "retry": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "error": null
+      },
+      "two_intents": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ],
+          [
+            "Label",
+            "O1",
+            "Label-002"
+          ],
+          [
+            "Label",
+            "O2",
+            "Label-003"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ],
+          [
+            "Label",
+            "O1",
+            "Label-002"
+          ],
+          [
+            "Label",
+            "O2",
+            "Label-003"
+          ]
+        ],
+        "error": null
+      },
+      "legacy_label": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "error": null
+      }
+    },
+    "diff_sha256": "460725eabef84e871ec8e920aba1f65a65016b16f4998d33eaec71a1f1c02898"
+  },
+  "recovery": null,
+  "next_action": "accept"
+}

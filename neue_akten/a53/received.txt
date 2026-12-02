@@ -1,0 +1,5 @@
+{
+  "decision": "implement",
+  "reason": "The user explicitly requested adding a `send_sample` function to `lager.py` to handle sample parcel booking, which requires modifying the existing `Versanddienst` logic to support this new action.",
+  "source": "def send_sample(auftrag, verbindung):\n    return verbindung.buchen(\"Sendung\", auftrag.bestellung, auftrag.vorgang)"
+}

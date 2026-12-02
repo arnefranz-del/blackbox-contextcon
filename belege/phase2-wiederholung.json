@@ -1,0 +1,349 @@
+{
+  "candidate": "19db8010a5079af3c4584b34a87959966a8ff4da",
+  "fresh_processes": 10,
+  "requests": 7680,
+  "expected": 1920,
+  "observed": 1920,
+  "results": [
+    {
+      "ok": true,
+      "status": "completed",
+      "requests": 768,
+      "expected_bookings": 192,
+      "actual_bookings": 192,
+      "scenarios": [
+        {
+          "seed": 17,
+          "threads": 1,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 71,
+          "threads": 4,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 113,
+          "threads": 8,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        }
+      ],
+      "seconds": 1.167
+    },
+    {
+      "ok": true,
+      "status": "completed",
+      "requests": 768,
+      "expected_bookings": 192,
+      "actual_bookings": 192,
+      "scenarios": [
+        {
+          "seed": 17,
+          "threads": 1,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 71,
+          "threads": 4,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 113,
+          "threads": 8,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        }
+      ],
+      "seconds": 1.196
+    },
+    {
+      "ok": true,
+      "status": "completed",
+      "requests": 768,
+      "expected_bookings": 192,
+      "actual_bookings": 192,
+      "scenarios": [
+        {
+          "seed": 17,
+          "threads": 1,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 71,
+          "threads": 4,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 113,
+          "threads": 8,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        }
+      ],
+      "seconds": 1.095
+    },
+    {
+      "ok": true,
+      "status": "completed",
+      "requests": 768,
+      "expected_bookings": 192,
+      "actual_bookings": 192,
+      "scenarios": [
+        {
+          "seed": 17,
+          "threads": 1,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 71,
+          "threads": 4,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 113,
+          "threads": 8,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        }
+      ],
+      "seconds": 1.222
+    },
+    {
+      "ok": true,
+      "status": "completed",
+      "requests": 768,
+      "expected_bookings": 192,
+      "actual_bookings": 192,
+      "scenarios": [
+        {
+          "seed": 17,
+          "threads": 1,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 71,
+          "threads": 4,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 113,
+          "threads": 8,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        }
+      ],
+      "seconds": 1.13
+    },
+    {
+      "ok": true,
+      "status": "completed",
+      "requests": 768,
+      "expected_bookings": 192,
+      "actual_bookings": 192,
+      "scenarios": [
+        {
+          "seed": 17,
+          "threads": 1,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 71,
+          "threads": 4,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 113,
+          "threads": 8,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        }
+      ],
+      "seconds": 1.337
+    },
+    {
+      "ok": true,
+      "status": "completed",
+      "requests": 768,
+      "expected_bookings": 192,
+      "actual_bookings": 192,
+      "scenarios": [
+        {
+          "seed": 17,
+          "threads": 1,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 71,
+          "threads": 4,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 113,
+          "threads": 8,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        }
+      ],
+      "seconds": 1.014
+    },
+    {
+      "ok": true,
+      "status": "completed",
+      "requests": 768,
+      "expected_bookings": 192,
+      "actual_bookings": 192,
+      "scenarios": [
+        {
+          "seed": 17,
+          "threads": 1,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 71,
+          "threads": 4,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 113,
+          "threads": 8,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        }
+      ],
+      "seconds": 1.095
+    },
+    {
+      "ok": true,
+      "status": "completed",
+      "requests": 768,
+      "expected_bookings": 192,
+      "actual_bookings": 192,
+      "scenarios": [
+        {
+          "seed": 17,
+          "threads": 1,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 71,
+          "threads": 4,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 113,
+          "threads": 8,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        }
+      ],
+      "seconds": 1.097
+    },
+    {
+      "ok": true,
+      "status": "completed",
+      "requests": 768,
+      "expected_bookings": 192,
+      "actual_bookings": 192,
+      "scenarios": [
+        {
+          "seed": 17,
+          "threads": 1,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 71,
+          "threads": 4,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        },
+        {
+          "seed": 113,
+          "threads": 8,
+          "requests": 256,
+          "expected_bookings": 64,
+          "actual_bookings": 64,
+          "ok": true
+        }
+      ],
+      "seconds": 1.334
+    }
+  ]
+}

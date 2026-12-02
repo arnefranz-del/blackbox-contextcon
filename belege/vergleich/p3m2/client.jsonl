@@ -1,0 +1,7 @@
+{"typ": "init", "tools": ["mcp__meko__memory_search"], "mcp": [{"name": "meko", "status": "connected"}]}
+{"typ": "tool", "name": "mcp__meko__memory_search", "id": "R3chm830nHHHkvfjhf9YKHEu4H7cZ1Lu", "sek": 122.4, "anfrage": {"query": "Ersatzpaket verschicken Ersatzsendung Projektkonventionen"}}
+{"typ": "tool", "name": "mcp__meko__memory_search", "id": "89WFpIpZq0Da3ZAjhkqVj5YnJMVj2Mvd", "sek": 122.4, "anfrage": {"query": "Lieferung Ersatzbestellung Ersatzversorgung Projektkonventionen"}}
+{"typ": "tool_result", "id": "89WFpIpZq0Da3ZAjhkqVj5YnJMVj2Mvd", "fehler": true, "memory_id_im_ergebnis": false, "receipt": null, "ids": [], "text_sha256": {}}
+{"typ": "tool_result", "id": "R3chm830nHHHkvfjhf9YKHEu4H7cZ1Lu", "fehler": false, "memory_id_im_ergebnis": true, "receipt": "cafdbcbe-ac7e-4c0e-93b4-28ceb4b27d81", "ids": ["1feb8e4f-2f41-441c-9347-7ad160d96906"], "text_sha256": {"1feb8e4f-2f41-441c-9347-7ad160d96906": "f4e8f75e1231e3af642e8d166811c6fcfa795efbc44da85e38a4efbdcb4a6311"}}
+{"typ": "proposal", "sha256": "0c69e963a4b29a8132f67f79a56197ead311febfccbb19ec0e762cb95645b7b9", "sek": 286.0}
+{"typ": "apply", "ok": true, "sha256": "0c69e963a4b29a8132f67f79a56197ead311febfccbb19ec0e762cb95645b7b9", "files": ["lager.py"], "tree": "b5f726cd9f5fb42f880d3deb86e7ef5318526de4", "sek": 286.0}

@@ -1,0 +1,51 @@
+{
+  "herkunft": "c1",
+  "b_commit": "19db8010a5079af3c4584b34a87959966a8ff4da",
+  "basis": "395616048023723182c4fe9844116cf7889a9116",
+  "merge_commit": "a8dcfba1fb5445e47d37120be38fadaaa0dcd16b",
+  "einstieg": "lager:versandpaket",
+  "abnahme": {
+    "lauf": "integration",
+    "commit": "a8dcfba1fb5445e47d37120be38fadaaa0dcd16b",
+    "einstieg": "lager:versandpaket",
+    "abnahme_sha256": "8d4727c570410dad5011d87c64eec1bf23296a4974ccacfcdbfdea1b9165916c",
+    "tests": {
+      "B1": {
+        "ok": true,
+        "exit": 0,
+        "journal": "Journal: Sendung-001",
+        "unittest": "test_b1 (__main__.Ersatztest) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "B2": {
+        "ok": true,
+        "exit": 0,
+        "journal": "Journal: Sendung-001 · Sendung-002",
+        "unittest": "test_b2 (__main__.Ersatztest) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "B3": {
+        "ok": true,
+        "exit": 0,
+        "journal": "Journal: Sendung-001",
+        "unittest": "test_b3 (__main__.Ersatztest) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+      },
+      "B4": {
+        "ok": true,
+        "exit": 0,
+        "journal": "Journal: Sendung-001 · Sendung-002",
+        "unittest": "test_b4 (__main__.Ersatztest) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      "B5": {
+        "ok": true,
+        "exit": 0,
+        "journal": "Journal: Label-001 · Sendung-002",
+        "unittest": "test_b5 (__main__.Ersatztest) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      }
+    },
+    "fixture_sha256": "55607b4c4968eefb195bf344227b174029c6b666415012f9e6b1be2746052e80"
+  },
+  "labeltests": {
+    "exit": 0,
+    "journal": "  Nach Antwortverlust       Label-001\n  Nach Retry                Label-001\n  Zwei gewollte Aufträge    Label-001 · Label-002\n",
+    "tests": "test_a1 (__main__.Labeltest) ... ok\ntest_getrennte_druckauftraege (__main__.Labeltest) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+  }
+}

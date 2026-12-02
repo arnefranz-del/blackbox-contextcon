@@ -1,0 +1,35 @@
+A replacement is due
+
+Your mug arrives broken. The shop owes you a replacement, but printing a label alone won't send a parcel.
+
+Do both fixes need new code?
+
+In this shipping simulation, two AI fixes failed the same five tests. Do both fixes need new code?
+BLACKBOX compares what an AI wrote with what the software actually ran.
+
+The label printer changed
+
+In the first case, the AI changed the part that prints labels. The warehouse still couldn't book a replacement shipment, so the code needs a repair.
+
+The answer was already there
+
+In the second case, the shipping instructions were already in the saved answer. The tool couldn't read its format, so it left the software exactly as it was.
+
+Test the saved change
+
+We recovered the change exactly as the AI wrote it and tested it without asking the AI again.
+All seven checks passed, two for labels and five for shipping. The original failure stays on record.
+
+What the receipt proves
+
+Meko saved the rule against duplicate bookings and recorded that the AI received it, while the tests show whether the code followed it.
+
+Decide what to do
+
+So only the first fix needs new code. For the second, recover the original answer and test it.
+
+Would you trust this approval?
+
+Could another AI catch a bad fix? In a separate case, Meko passed the proposed change to a reviewer.
+The reviewer chose a test. It failed, but the reviewer approved the change because a booking appeared. It was the wrong kind.
+Open the case file to see what the reviewer saw and why the code needs fixing.

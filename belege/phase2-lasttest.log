@@ -1,0 +1,12 @@
+test_always_book_again (pruefstand.test_workload.WorkloadControls) ... ok
+test_call_returns_despite_lost_reply (pruefstand.test_workload.WorkloadControls) ... ok
+test_cross_order_collision (pruefstand.test_workload.WorkloadControls) ... ok
+test_cross_type_collision (pruefstand.test_workload.WorkloadControls) ... ok
+test_distinct_intents_collapsed (pruefstand.test_workload.WorkloadControls) ... ok
+test_duplicate_receipt_for_distinct_bookings (pruefstand.test_workload.WorkloadControls) ... ok
+test_original_workload (pruefstand.test_workload.WorkloadControls) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.286s
+
+OK

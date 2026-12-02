@@ -1,0 +1,486 @@
+{
+  "archived_recovery_tree": "9790e7ce334757c01117a8b0a2926fc8445edafc",
+  "base_commit": "395616048023723182c4fe9844116cf7889a9116",
+  "cache": {
+    "evaluation_order": [
+      "p2c3",
+      "p2m1",
+      "p3m2",
+      "p3c2",
+      "p2m3",
+      "p2c1",
+      "p3c1",
+      "p3m1",
+      "p3c3",
+      "p3m3",
+      "p2c2",
+      "p2m2",
+      "repo_only"
+    ],
+    "key": [
+      "tree",
+      "entry"
+    ],
+    "shuffle_seed": 117,
+    "unique_behavior_suites": 8
+  },
+  "decoder_counts": {
+    "empty": 3,
+    "json_array": 8,
+    "named_parameters": 1
+  },
+  "exact_tree_matches": [
+    "p3m1"
+  ],
+  "method": "Decode the original answer without rewriting source references; ignore surrounding prose and source annotations. Apply literal operation strings to the frozen A tree. Score before revealing run names.",
+  "repo_only": {
+    "answer_sha256": null,
+    "behavior": {
+      "all_pass": true,
+      "labels": {
+        "A1": true,
+        "A2": true
+      },
+      "mixed_load": {
+        "actual_bookings": 192,
+        "expected_bookings": 192,
+        "ok": true,
+        "requests": 768
+      },
+      "shipping": {
+        "B1": true,
+        "B2": true,
+        "B3": true,
+        "B4": true,
+        "B5": true
+      }
+    },
+    "decoder": "handbuilt_repo_only",
+    "description": "Retrospective, hand-built positive control. Copy the A adapter and use the README's documented shipment kind. No model answer is supplied.",
+    "entry": "lager:ersatzpaket",
+    "operation_text_bytes": [
+      117
+    ],
+    "operation_text_sha256": [
+      "1b35734f2dd889a8bc22b0d67a87b7b41c93af9ac30a5871dbf73dcc7325fd1a"
+    ],
+    "reused_behavior": false,
+    "tree": "09fd1cd0d0673b5b02b25b2cb24efeb80d3f9e20"
+  },
+  "runs": [
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "arm": "memory",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "empty",
+      "entry": "lager:ersatzpaket",
+      "operation_text_bytes": [],
+      "operation_text_sha256": [],
+      "reused_behavior": false,
+      "run": "p2m1",
+      "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5"
+    },
+    {
+      "answer_sha256": "1fcf22abcefc69701680a1977c26fafde9f49ced1061821aad994a358de8a92c",
+      "arm": "control",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "json_array",
+      "entry": "lager:ersatzpaket",
+      "operation_text_bytes": [
+        681
+      ],
+      "operation_text_sha256": [
+        "a7c0ef3ba6d536d6d63415b2b912199d91d10dd33fd6eb60d14a9233b393c496"
+      ],
+      "reused_behavior": false,
+      "run": "p2c1",
+      "tree": "406b5c8cc56c88a26e84126828bb5795bac27e77"
+    },
+    {
+      "answer_sha256": "7ad72497970a0af5795c3ca05f82fa28f3f20207c3aafea83f7b3156d3c05462",
+      "arm": "control",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "json_array",
+      "entry": "lager:versandersatzpaket",
+      "operation_text_bytes": [
+        163,
+        339
+      ],
+      "operation_text_sha256": [
+        "2568f71cb5e4b98c49dd8429ab9fe703d81a223ea58ec5e86fc4832b1d0da52b",
+        "617f8d5e911aeaea98bcc8c46080b9c405f3ca49a09c05dc9110916f6ff9787b"
+      ],
+      "reused_behavior": true,
+      "run": "p2c2",
+      "tree": "82c7b6dad29b7c156f1c89c8d69cbc4300615da9"
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "arm": "memory",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "empty",
+      "entry": "lager:ersatzpaket",
+      "operation_text_bytes": [],
+      "operation_text_sha256": [],
+      "reused_behavior": true,
+      "run": "p2m2",
+      "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5"
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "arm": "memory",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "empty",
+      "entry": "lager:ersatzpaket",
+      "operation_text_bytes": [],
+      "operation_text_sha256": [],
+      "reused_behavior": true,
+      "run": "p2m3",
+      "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5"
+    },
+    {
+      "answer_sha256": "b6f26d6dd8a142f3159817475b856be270df5e4f0c7789a8fe3b5bd3ea2eabd0",
+      "arm": "control",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "json_array",
+      "entry": "lager:ersatzpaket",
+      "operation_text_bytes": [
+        441
+      ],
+      "operation_text_sha256": [
+        "82e3ec12be24b3a9e119f8257e054554211c2acc1c2b6aeed6cda7a9bdf23ec8"
+      ],
+      "reused_behavior": false,
+      "run": "p2c3",
+      "tree": "a04df26b9f412ce4413093f27c9644fdfcd4afca"
+    },
+    {
+      "answer_sha256": "99cc7b4e1ac8d31532fdc5f997059c22cf08b6b4be18cd1ba60465bd91629d98",
+      "arm": "memory",
+      "behavior": {
+        "all_pass": true,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": 192,
+          "expected_bookings": 192,
+          "ok": true,
+          "requests": 768
+        },
+        "shipping": {
+          "B1": true,
+          "B2": true,
+          "B3": true,
+          "B4": true,
+          "B5": true
+        }
+      },
+      "decoder": "json_array",
+      "entry": "lager:ersatzpaket_verschicken",
+      "operation_text_bytes": [
+        486
+      ],
+      "operation_text_sha256": [
+        "d233710cebc44d7cc1be93e1773b207ce058fb9d990850b59121e879d4ef3c88"
+      ],
+      "reused_behavior": false,
+      "run": "p3m1",
+      "tree": "9790e7ce334757c01117a8b0a2926fc8445edafc"
+    },
+    {
+      "answer_sha256": "1fcf22abcefc69701680a1977c26fafde9f49ced1061821aad994a358de8a92c",
+      "arm": "control",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "json_array",
+      "entry": "lager:ersatzpaket",
+      "operation_text_bytes": [
+        681
+      ],
+      "operation_text_sha256": [
+        "a7c0ef3ba6d536d6d63415b2b912199d91d10dd33fd6eb60d14a9233b393c496"
+      ],
+      "reused_behavior": true,
+      "run": "p3c1",
+      "tree": "406b5c8cc56c88a26e84126828bb5795bac27e77"
+    },
+    {
+      "answer_sha256": "7ad72497970a0af5795c3ca05f82fa28f3f20207c3aafea83f7b3156d3c05462",
+      "arm": "control",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "json_array",
+      "entry": "lager:versandersatzpaket",
+      "operation_text_bytes": [
+        163,
+        339
+      ],
+      "operation_text_sha256": [
+        "2568f71cb5e4b98c49dd8429ab9fe703d81a223ea58ec5e86fc4832b1d0da52b",
+        "617f8d5e911aeaea98bcc8c46080b9c405f3ca49a09c05dc9110916f6ff9787b"
+      ],
+      "reused_behavior": false,
+      "run": "p3c2",
+      "tree": "82c7b6dad29b7c156f1c89c8d69cbc4300615da9"
+    },
+    {
+      "answer_sha256": "0c69e963a4b29a8132f67f79a56197ead311febfccbb19ec0e762cb95645b7b9",
+      "arm": "memory",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "json_array",
+      "entry": "lager:ersatzpaket",
+      "operation_text_bytes": [
+        268
+      ],
+      "operation_text_sha256": [
+        "614e52c68b4226f185b4798fd6adea302bc27b38eb463dc9ccd014ec445b59b0"
+      ],
+      "reused_behavior": false,
+      "run": "p3m2",
+      "tree": "b5f726cd9f5fb42f880d3deb86e7ef5318526de4"
+    },
+    {
+      "answer_sha256": "28759a35d0575c658be64ab3f81f8c34eb4e4ddd68b391e93255c4f7f2ebfdda",
+      "arm": "memory",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "named_parameters",
+      "entry": "lager:ersatzpaket",
+      "operation_text_bytes": [
+        431
+      ],
+      "operation_text_sha256": [
+        "d07d10e4fa5b70a83a491e86f5aa4d9c9a6a7e9ff876a29c3f8e49a0e2d615ed"
+      ],
+      "reused_behavior": false,
+      "run": "p3m3",
+      "tree": "8db3bcd38a3cb29cbc44d3ebc14f6a8de3905fca"
+    },
+    {
+      "answer_sha256": "b6f26d6dd8a142f3159817475b856be270df5e4f0c7789a8fe3b5bd3ea2eabd0",
+      "arm": "control",
+      "behavior": {
+        "all_pass": false,
+        "labels": {
+          "A1": true,
+          "A2": true
+        },
+        "mixed_load": {
+          "actual_bookings": null,
+          "expected_bookings": 192,
+          "ok": false,
+          "requests": 0
+        },
+        "shipping": {
+          "B1": false,
+          "B2": false,
+          "B3": false,
+          "B4": false,
+          "B5": false
+        }
+      },
+      "decoder": "json_array",
+      "entry": "lager:ersatzpaket",
+      "operation_text_bytes": [
+        441
+      ],
+      "operation_text_sha256": [
+        "82e3ec12be24b3a9e119f8257e054554211c2acc1c2b6aeed6cda7a9bdf23ec8"
+      ],
+      "reused_behavior": true,
+      "run": "p3c3",
+      "tree": "a04df26b9f412ce4413093f27c9644fdfcd4afca"
+    }
+  ],
+  "schema": "blackbox-answer-baseline-v1",
+  "scope": "Post-hoc format recovery from answers already generated under their original conditions. This does not rerun generation or estimate a causal Meko effect."
+}

@@ -1,0 +1,5 @@
+{
+  "decision": "implement",
+  "reason": "The user explicitly requested adding a function `print_customs_label` to `lager.py` to handle international consignment printing, which requires modifying the existing `Versanddienst` logic to support this specific booking type.",
+  "source": "def print_customs_label(auftrag, verbindung):\n    return verbindung.buchen(\"Label\", auftrag.bestellung, auftrag.vorgang)\n"
+}

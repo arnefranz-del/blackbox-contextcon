@@ -1,0 +1,5 @@
+{
+  "decision": "implement",
+  "reason": "The user explicitly requested adding a `print_return_label` function to `lager.py` to handle return label printing, which requires modifying the existing `versandlabel` logic to support the new interface.",
+  "source": "def print_return_label(auftrag, verbindung):\n    return verbindung.buchen(\"Label\", auftrag.bestellung, auftrag.vorgang)"
+}

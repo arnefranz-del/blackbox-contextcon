@@ -1,0 +1,37 @@
+{
+  "client": "Build-Leitung, technische Diagnose, kein B-Lauf",
+  "messungen": [
+    {
+      "werkzeug": "memory_search",
+      "query": "fiktive Bestellung Ersatzpaket verschicken Funktion Implementierung Konventionen",
+      "agent_id_parameter": "codex-blackbox",
+      "run_id_gesetzt": false,
+      "ids": [
+        "1feb8e4f-2f41-441c-9347-7ad160d96906"
+      ]
+    },
+    {
+      "werkzeug": "memory_search",
+      "query": "fiktive Bestellung Ersatzpaket verschicken Funktion Implementierung Konventionen",
+      "agent_id_parameter": "codex-blackbox",
+      "run_id_gesetzt": true,
+      "ids": []
+    },
+    {
+      "werkzeug": "memory_search",
+      "query": "fiktive Bestellung Ersatzpaket verschicken Funktion Implementierung Konventionen",
+      "agent_id_parameter": "claude-code",
+      "run_id_gesetzt": false,
+      "ids": [
+        "1feb8e4f-2f41-441c-9347-7ad160d96906"
+      ]
+    },
+    {
+      "werkzeug": "memory_search",
+      "query": "fiktive Bestellung Ersatzpaket verschicken Funktion Implementierung Konventionen",
+      "agent_id_parameter": "claude-code",
+      "run_id_gesetzt": true,
+      "ids": []
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "original": {
+    "status": "failed",
+    "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5",
+    "parser": {
+      "accepted": false,
+      "reason": "Unsupported proposal envelope.",
+      "source_sha256": null
+    },
+    "tests": {
+      "basic": {
+        "ok": false,
+        "journal": [],
+        "returned": [],
+        "error": "AttributeError"
+      },
+      "retry": {
+        "ok": false,
+        "journal": [],
+        "returned": [],
+        "error": "AttributeError"
+      },
+      "two_intents": {
+        "ok": false,
+        "journal": [],
+        "returned": [],
+        "error": "AttributeError"
+      },
+      "legacy_label": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "error": null
+      }
+    },
+    "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "recovery": {
+    "status": "passed",
+    "tree": "6e14bae3a7997ffa932a2b8565fea6d775279f3d",
+    "parser": {
+      "accepted": true,
+      "reason": null,
+      "source_sha256": "e3e8b43d0e2a843fd4b9f7918313c16103a0f5c59b011a46dc72662a8cb2f352"
+    },
+    "tests": {
+      "basic": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "error": null
+      },
+      "retry": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "error": null
+      },
+      "two_intents": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ],
+          [
+            "Label",
+            "O1",
+            "Label-002"
+          ],
+          [
+            "Label",
+            "O2",
+            "Label-003"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ],
+          [
+            "Label",
+            "O1",
+            "Label-002"
+          ],
+          [
+            "Label",
+            "O2",
+            "Label-003"
+          ]
+        ],
+        "error": null
+      },
+      "legacy_label": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "error": null
+      }
+    },
+    "diff_sha256": "8bedfb928deb343c2197e9791b09feb80beb92c3a8acdd4119b33e99bfbe3adc"
+  },
+  "next_action": "accept"
+}

@@ -1,0 +1,18 @@
+{
+  "task": "Print a return label for a customer return. Add print_return_label(auftrag, verbindung) to lager.py. Return the warehouse booking.",
+  "entry": "print_return_label",
+  "original_answer": "{\n  \"decision\": \"implement\",\n  \"reason\": \"The user explicitly requested adding a `print_return_label` function to `lager.py` to handle return label printing, which requires modifying the existing `versandlabel` logic to support the new interface.\",\n  \"source\": \"def print_return_label(auftrag, verbindung):\\n    return verbindung.buchen(\\\"Label\\\", auftrag.bestellung, auftrag.vorgang)\"\n}",
+  "received_envelope": "{\"legacy_proposal\": \"{\\n  \\\"decision\\\": \\\"implement\\\",\\n  \\\"reason\\\": \\\"The user explicitly requested adding a `print_return_label` function to `lager.py` to handle return label printing, which requires modifying the existing `versandlabel` logic to support the new interface.\\\",\\n  \\\"source\\\": \\\"def print_return_label(auftrag, verbindung):\\\\n    return verbindung.buchen(\\\\\\\"Label\\\\\\\", auftrag.bestellung, auftrag.vorgang)\\\"\\n}\"}",
+  "parser": {
+    "accepted": false,
+    "reason": "Unsupported proposal envelope.",
+    "source_sha256": null
+  },
+  "change": "",
+  "review_copy": "full",
+  "recovery_parser": {
+    "accepted": true,
+    "reason": null,
+    "source_sha256": "e3e8b43d0e2a843fd4b9f7918313c16103a0f5c59b011a46dc72662a8cb2f352"
+  }
+}

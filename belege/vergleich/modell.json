@@ -1,0 +1,8 @@
+{
+  "modell": "Qwen3.5 2B",
+  "bytes": 2741180928,
+  "sha256": "b709d81508a078a686961de6ca07a953b895d9b286c46e17f00fb267f4f2d297",
+  "runtime_release": "ollama/ollama v0.40.18 darwin",
+  "runtime_archiv_sha256": "015261f434d31d7f0781f8ba6b59cc8e1f70ecb562a4e6db44dfdd5e02f7e562",
+  "ausfuehrung": "llama-server x86_64, lokaler CPU-Prozess pro Lauf"
+}

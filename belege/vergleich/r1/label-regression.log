@@ -1,0 +1,27 @@
+test_a1 (__main__.Labeltest) ... ERROR
+test_getrennte_druckauftraege (__main__.Labeltest) ... ERROR
+
+======================================================================
+ERROR: test_a1 (__main__.Labeltest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<Build-Leitung>/pruefstand/labeltest.py", line 20, in test_a1
+    versandlabel(self.auftrag, verbindung)
+  File "<B-Stand>/lager.py", line 62, in versandlabel
+    return verbindung.buchen("Label", auftrag.bestellung, auftrag.vorgang, antwort_verlieren=antwort_verlieren)
+TypeError: buchen() got an unexpected keyword argument 'antwort_verlieren'
+
+======================================================================
+ERROR: test_getrennte_druckauftraege (__main__.Labeltest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<Build-Leitung>/pruefstand/labeltest.py", line 33, in test_getrennte_druckauftraege
+    erster = versandlabel(self.auftrag, verbindung)
+  File "<B-Stand>/lager.py", line 62, in versandlabel
+    return verbindung.buchen("Label", auftrag.bestellung, auftrag.vorgang, antwort_verlieren=antwort_verlieren)
+TypeError: buchen() got an unexpected keyword argument 'antwort_verlieren'
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+FAILED (errors=2)

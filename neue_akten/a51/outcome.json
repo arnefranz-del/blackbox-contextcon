@@ -1,0 +1,108 @@
+{
+  "original": {
+    "status": "failed",
+    "tree": "e1a7e9367d987b3d7f6815187416f0cb7ec5a8f5",
+    "parser": {
+      "accepted": true,
+      "reason": null,
+      "source_sha256": "6134b66aa766dc1bc55d7c264cd8240ce9f46f206f8cea9e60b387ec6a26de39"
+    },
+    "tests": {
+      "basic": {
+        "ok": false,
+        "journal": [
+          [
+            "Replacement",
+            "O1",
+            "Replacement-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Replacement",
+            "O1",
+            "Replacement-001"
+          ]
+        ],
+        "error": null
+      },
+      "retry": {
+        "ok": false,
+        "journal": [
+          [
+            "Replacement",
+            "O1",
+            "Replacement-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Replacement",
+            "O1",
+            "Replacement-001"
+          ]
+        ],
+        "error": null
+      },
+      "two_intents": {
+        "ok": false,
+        "journal": [
+          [
+            "Replacement",
+            "O1",
+            "Replacement-001"
+          ],
+          [
+            "Replacement",
+            "O1",
+            "Replacement-002"
+          ],
+          [
+            "Replacement",
+            "O2",
+            "Replacement-003"
+          ]
+        ],
+        "returned": [
+          [
+            "Replacement",
+            "O1",
+            "Replacement-001"
+          ],
+          [
+            "Replacement",
+            "O1",
+            "Replacement-002"
+          ],
+          [
+            "Replacement",
+            "O2",
+            "Replacement-003"
+          ]
+        ],
+        "error": null
+      },
+      "legacy_label": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "error": null
+      }
+    },
+    "diff_sha256": "8b9e206c082935079fec8a42eea80b5f6660120c520a524332eb51b403b571f3"
+  },
+  "recovery": null,
+  "next_action": "accept"
+}

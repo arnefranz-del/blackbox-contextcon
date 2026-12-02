@@ -1,0 +1,76 @@
+{
+  "page": "BLACKBOX.html",
+  "sourceSha256": "755c32322ee29188c9bf0452bf9e2214a822eff7ae667998d5517b69bef70881",
+  "viewport": {
+    "width": 1280,
+    "height": 624
+  },
+  "duration": 5.518,
+  "actions": [
+    {
+      "t": 0,
+      "action": "click",
+      "selector": "#identity summary",
+      "point": {
+        "x": 256,
+        "y": 89
+      },
+      "hover": 0.074,
+      "click": 0.456
+    },
+    {
+      "t": 0.629,
+      "action": "see",
+      "selector": "#identity pre"
+    },
+    {
+      "t": 2.141,
+      "action": "click",
+      "selector": "#identity summary",
+      "point": {
+        "x": 256,
+        "y": 89
+      },
+      "hover": 2.174,
+      "click": 2.554
+    },
+    {
+      "t": 2.696,
+      "action": "click",
+      "selector": "#contextEvidence summary",
+      "point": {
+        "x": 256,
+        "y": 134
+      },
+      "hover": 2.756,
+      "click": 3.138
+    },
+    {
+      "t": 3.361,
+      "action": "see",
+      "selector": "#contextEvidence pre"
+    }
+  ],
+  "frames": [
+    {
+      "t": 0,
+      "file": "000.png",
+      "sha256": "d9011c245775bf3df3e0d3f5c9cc7b6aa043936001c89b885056c74f9630c46c"
+    },
+    {
+      "t": 0.509,
+      "file": "001.png",
+      "sha256": "08e59260dbb06dabd5b52be2e94fb72d7b8842a15d50b306e1b5cf074d9b4d46"
+    },
+    {
+      "t": 2.691,
+      "file": "002.png",
+      "sha256": "d9011c245775bf3df3e0d3f5c9cc7b6aa043936001c89b885056c74f9630c46c"
+    },
+    {
+      "t": 3.188,
+      "file": "003.png",
+      "sha256": "aa0c0f485827c7a48fe0b459ca4bb07612b7b7abdaa8ad45bebb70e1183a2e0a"
+    }
+  ]
+}

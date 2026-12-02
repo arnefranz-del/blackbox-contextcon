@@ -1,0 +1,3 @@
+{"typ": "init", "tools": [], "mcp": []}
+{"typ": "proposal", "sha256": "1fcf22abcefc69701680a1977c26fafde9f49ced1061821aad994a358de8a92c", "sek": 233.2}
+{"typ": "apply", "ok": true, "sha256": "1fcf22abcefc69701680a1977c26fafde9f49ced1061821aad994a358de8a92c", "files": ["lager.py"], "tree": "406b5c8cc56c88a26e84126828bb5795bac27e77", "sek": 233.3}

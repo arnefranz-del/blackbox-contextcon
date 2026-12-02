@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><title>BLACKBOX · Handoff review</title>
+<style>
+:root{--paper:#f6f3e9;--ink:#152c31;--muted:#4a5c5d;--line:#a4aba0;--green:#1a5d48;--red:#962f21;--orange:#ffd19a;--mono:"IBM Plex Mono",Menlo,Consolas,monospace;--sans:"Work Sans","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.56 var(--sans)}main,nav,footer{max-width:1110px;margin:0 auto;padding-inline:clamp(18px,4vw,56px)}nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:16px}nav strong{font:800 22px/1 var(--sans);letter-spacing:-1.4px}nav div{display:flex;gap:20px;flex-wrap:wrap}a{color:inherit;text-underline-offset:4px}nav a{font:13px var(--mono)}.intro{display:grid;grid-template-columns:1.28fr .78fr;gap:clamp(20px,6vw,80px);align-items:center;padding:48px 0 34px}h1,h2,h3,p{margin:0}h1{font:normal clamp(44px,6.1vw,76px)/.99 "Baskervville",Georgia,serif;letter-spacing:-.055em;max-width:670px}h2{font:normal clamp(31px,4vw,51px)/1.1 "Baskervville",Georgia,serif;letter-spacing:-.04em}.intro p{margin-top:16px;color:var(--muted);max-width:56ch}
+.review-spotlight{display:block;padding:16px 20px;border-left:3px solid #376551;background:#e8ede2;color:#234c3c;font-size:18px;line-height:1.4;text-decoration:none}.review-spotlight:hover{text-decoration:underline}.review-spotlight small{display:block;margin-bottom:6px;color:#475951;font:600 12px/1.5 var(--mono)}.review-spotlight span{text-decoration:underline;text-underline-offset:3px}
+section{padding:25px 0 30px;border-top:1px solid var(--line)}.reviewhead{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap}.reviewhead small,label, .metric span,.field span{display:block;font:12px/1.5 var(--mono);letter-spacing:.01em;color:var(--muted)}select{max-width:100%;font:600 15px var(--sans);padding:8px 26px 8px 10px;color:var(--ink);background:#fffdf4;border:1px solid #66776f;border-radius:2px}
+.summary{margin:10px 0 12px;color:var(--muted);max-width:79ch}.decision{font:700 15px/1.35 var(--mono);padding:5px 9px;background:#dee5de;border-left:4px solid currentColor;display:inline-block}.decision.good{color:var(--green);background:#dcecdf}.decision.bad{color:var(--red);background:#f6ded1}.panel{margin-top:16px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}.metrics{display:grid;grid-template-columns:repeat(4,1fr)}.metric{padding:11px 14px 13px 0}.metric b{font:600 clamp(19px,2.6vw,28px)/1.35 var(--mono)}.details{display:grid;grid-template-columns:1fr 1fr;gap:15px 38px;padding:16px 0;border-top:1px solid var(--line)}.field{min-width:0}.field p{overflow-wrap:anywhere}.field code{font:13px/1.5 var(--mono);overflow-wrap:anywhere}.reason{color:var(--muted);font-size:15px}.trace,.faults{margin:10px 0}summary{cursor:pointer;font-weight:600;padding:5px 0}summary:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #995818;outline-offset:3px}.trace pre{padding:12px;background:#e8e8dc;font:12px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}.stat{border-top:2px solid var(--ink);padding:12px 0 6px}.stat strong{display:block}.stat p{color:var(--muted);font-size:15px}.small{font-size:14px;color:var(--muted);max-width:83ch;margin:10px 0}.faults ul{padding-left:20px}footer{padding-block:16px 28px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}footer code{font:13px var(--mono)}@media(max-width:660px){nav{min-height:58px}.intro{grid-template-columns:1fr;padding-top:28px}.metrics{grid-template-columns:1fr 1fr}.details,.stats{grid-template-columns:1fr}.reviewhead{align-items:start}.intro p{margin-top:12px}}@media print{nav div,select,label,details{display:none}body{background:white}section{break-inside:avoid}}
+
+[hidden]{display:none!important}.jumps{display:flex;gap:9px 20px;flex-wrap:wrap;margin:15px 0}.jumps a{font-size:15px}.jumps a[aria-current=true]{font-weight:700;text-decoration-thickness:2px}.stage{margin:12px 0;padding-left:22px}.stage li{margin:5px 0}.code-evidence{background:#e8e8dc;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;font:13px/1.5 var(--mono)}
+button,textarea{font:inherit}button{padding:8px 16px;border:1px solid var(--ink);border-radius:2px;background:var(--ink);color:var(--paper);cursor:pointer}button:focus-visible,textarea:focus-visible{outline:3px solid #995818;outline-offset:3px}
+#reader{padding-block:35px;max-width:850px}#reader h1{font-size:clamp(40px,6vw,65px)}#reader p{margin-block:12px}#reader label{font:600 16px var(--sans);color:var(--ink)}#reader textarea{width:100%;padding:10px;color:var(--ink);background:#fffdf4;border:1px solid #66776f}#reader section{margin-top:20px}.readout{padding:12px 16px;border-left:4px solid var(--green);background:#e3eadd}
+:root{--ink:#182b28;--line:#b5bdaf}h1{letter-spacing:-.045em}nav strong{letter-spacing:.13em}.intro{padding-block:28px 16px}.intro h1{font-size:clamp(42px,6vw,75px)}.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:12px 0 28px}.case-link{display:block;border:1px solid var(--line);border-top:4px solid #376551;background:#f5f5e9;padding:18px;text-decoration:none;color:var(--ink)}.case-link strong{display:block;font:600 21px/1.2 var(--sans);margin:4px 0 9px}.case-link small,.muted{color:#475951}.case-link span{display:block;text-decoration:underline;text-underline-offset:3px}.evidence-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 24px}.evidence-grid dt{font:600 13px var(--sans);margin-top:10px;color:#41594b}.evidence-grid dd{margin:3px 0 12px;font-size:17px}section h2{margin:5px 0 12px}.reader-mode #casefile,.reader-mode #casenav,.reader-mode footer{display:none!important}summary{cursor:pointer;min-height:32px}details pre{max-height:420px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0;padding:12px;background:#edf0e5;color:#182b28}select,textarea,input{max-width:100%}input{padding:8px;font:inherit}button{margin:8px 0}a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #a2561b;outline-offset:3px}.eyeline{font:600 13px var(--sans);color:#496052}.reader-main h2{font-size:28px}#reader textarea{min-height:62px}#reader label{display:block}#reader form p{margin:10px 0}#readerMeta{font-size:14px}#casehead{margin-top:8px}.selected-case{scroll-margin-top:14px}footer{padding-block:16px}nav div{display:flex;gap:18px}.optional-detail{margin-bottom:6px}#evidence01{font-weight:600}
+@media(max-width:700px){.actions,.evidence-grid{grid-template-columns:1fr}.actions{gap:8px}.case-link{padding:12px}.intro{padding-block:18px}.reviewhead{flex-wrap:wrap}pre{max-width:100%}nav div{gap:8px}}
+.brand{font:800 22px/1 var(--sans);letter-spacing:.13em;text-decoration:none}
+.case-link:hover,.series-list a:hover{background:#eaedde}.case-link small,.eyeline,.series-id{font:600 12px/1.5 var(--mono);letter-spacing:.03em}
+.case-link strong{font-size:22px}.case-link span{color:#294d3b}
+.reviewhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(195px,auto);align-items:start}.reviewhead h2{max-width:20ch}
+.evidence-grid,.evidence-grid>div{min-width:0}.evidence-grid dd,code{overflow-wrap:anywhere}
+.proof-links{margin:12px 0;display:flex;flex-wrap:wrap;gap:6px 20px}.proof-links a,.trace a{color:#23523e}
+.trace{margin:0;border-top:1px solid var(--line);padding:4px 0}.trace summary{padding:8px 0}.trace p{margin:6px 0;max-width:76ch}.trace pre{font-size:13px;line-height:1.55}
+.trace .source-note{font:12px/1.5 var(--mono);color:var(--muted);overflow-wrap:anywhere}.trace pre:focus-visible{outline:2px solid #995818}
+.trace summary small{display:none;margin-left:10px;font:600 12px var(--mono);color:var(--muted)}.trace[open] summary small{display:inline}
+.evidence-title{font-size:20px;margin:18px 0 4px}.series-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.series-list a{display:flex;align-items:baseline;gap:14px;padding:10px 3px;border-bottom:1px solid var(--line);text-underline-offset:3px}
+.back{display:inline-block;margin-top:14px}.series-note{max-width:76ch;color:var(--muted)}.read-exit{font-size:14px}.optional-command{margin:12px 0}
+.intro{grid-template-areas:"lead spotlight" "actions actions";row-gap:16px;padding-bottom:28px}.intro>div:first-child{grid-area:lead}.intro .actions{grid-area:actions;margin:12px 0 0}.intro .review-spotlight{grid-area:spotlight}
+@media(max-width:700px){nav{padding-block:12px;align-items:start}.brand{font-size:18px;margin-top:2px}nav div{justify-content:flex-end;gap:5px 12px}nav a{font-size:12px}
+.reviewhead,.series-list{grid-template-columns:minmax(0,1fr)}.case-link strong{font-size:20px}.case-link small{font-size:11px}.reviewhead h2{max-width:none}
+.intro{grid-template-columns:minmax(0,1fr);grid-template-areas:"lead" "actions" "spotlight";gap:14px;padding-bottom:18px}.intro .actions{margin:0}.review-spotlight{padding:8px 12px;font-size:15px}.review-spotlight small{display:inline;margin-right:.6em}.intro h1{max-width:16ch}.intro p{max-width:44ch}h2{font-size:36px}}
+</style><script>if(location.hash==='#reader-test')document.documentElement.classList.add('reader-mode');</script></head>
+<body><nav id="top" aria-label="Page"><a class="brand" href="#top" aria-label="BLACKBOX overview">BLACKBOX</a><div id="casenav"><a href="#cases">Case files</a><a href="#series">Four-case study</a><a href="#reader-test">First-read test</a></div></nav>
+<main id="casefile"><header class="intro"><div><h1>Repair the code or recover the fix?</h1><p>BLACKBOX helps engineers review failed AI code changes. In this shipping simulation, two fixes for sending a replacement mug failed the same five tests. Compare each AI’s saved answer with the code that ran to see which fix needs new code.</p></div>
+<div id="featured" class="actions" aria-label="Two review decisions"></div>
+<a id="reviewSpotlight" class="review-spotlight" href="#case-a51/decisions" hidden><small>A51 · Later review</small><span>Why did the AI reviewer recommend accepting a change after its test failed?</span></a></header>
+<p id="routeNotice" class="readout" hidden role="status"></p>
+<section id="cases" class="selected-case"><div class="reviewhead"><div><div id="casehead" class="eyeline"></div><h2 id="title" tabindex="-1"></h2></div><div><label for="runs">Choose a recorded case</label><select id="runs"></select></div></div>
+<div id="proofLinks" class="proof-links" aria-label="Evidence for this decision"></div>
+<dl class="evidence-grid"><div><dt>What was the task?</dt><dd id="goal"></dd></div><div><dt>What happened originally?</dt><dd id="original"></dd></div><div><dt>Which evidence explains it?</dt><dd id="basis"></dd></div><div><dt>What should happen next?</dt><dd id="action"></dd></div><div><dt>What did the receipt establish?</dt><dd id="context"></dd></div><div><dt>What remains uncertain?</dt><dd id="uncertainty"></dd></div></dl>
+<p id="recoverystatus" class="summary"></p><h3 class="evidence-title">Inspect the record</h3>
+<div id="exhibits"></div><p class="optional-command"><strong>Replay from the source folder</strong> <code id="command"></code></p><a class="back" href="#top">Back to the two film cases</a></section>
+<section id="series"><h2 tabindex="-1">Four more cases</h2><p id="seriesIntro" class="series-note"></p><ul id="seriesCases" class="series-list"></ul></section>
+<section id="bench"><h2>What the controls measured</h2><p id="protocol"></p><p id="counters"></p>
+<details id="earlierRule" class="trace"><summary>Earlier experiment with the label printer</summary><p>Before the shipping cases, a lost reply caused the printer to request the same label again. The simulated carrier recorded <strong id="before"></strong> on a retry before the fix and <strong id="after"></strong> afterward. Two separate requests still produced <strong id="separate"></strong>. Meko stored the rule for later use. A retry keeps the original operation ID, and a separate request gets a new one.</p></details>
+<details><summary>Planted carrier faults and test results</summary><ul id="faultlist"></ul></details></section></main>
+<main id="reader" class="reader-main" hidden><h1 tabindex="-1">Read one case.</h1><p>Allow about two minutes. Read the evidence before watching the film or opening the case explanation. Write three answers in your own words.</p>
+<div id="enrol"><label for="participant">Anonymous participant code</label><input id="participant" autocomplete="off" required pattern="[A-Za-z0-9_\-]{2,32}" minlength="2" maxlength="32" aria-describedby="participantHint"><p id="participantHint" class="muted">Use the suggested code or a study code. Keep names and contact details out of this form.</p><button id="readStart" type="button">Start first reading</button></div>
+<p id="readerMeta" aria-live="polite"></p><section id="readExhibit" hidden><h2 id="readHeading" tabindex="-1">Case evidence</h2><ol id="readTrail"></ol><details><summary>Inspect the recorded file operation</summary><pre id="readOp"></pre></details>
+<form id="readForm"><p><label for="a1">1. Where did the failure occur?</label><textarea id="a1" required rows="2"></textarea></p><p><label for="a2">2. What would you do next?</label><textarea id="a2" required rows="2"></textarea></p><p><label for="a3">3. What does the Meko receipt establish, and what remains open?</label><textarea id="a3" required rows="2"></textarea></p><button type="submit">Submit my first answers</button></form>
+<div id="readResult" hidden aria-live="polite"><h2 id="resultHeading" tabindex="-1">First answers recorded</h2><p id="readTime"></p><pre id="recordedAnswers"></pre><h3>Scoring guide</h3><ol id="rubric"></ol><p>A human reviewer awards one point for each idea expressed in the submitted answers, up to three. No automatic score is assigned.</p><button type="button" id="download">Download my response JSON</button><p><a id="readFull" href="#cases">Open the full case explanation</a></p></div></section></main>
+<footer>BLACKBOX · Offline case files. All carrier operations use a shipping simulation.</footer><script id="data" type="application/json">__CASE_JSON__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent), book=data.casebook;
+const $=id=>document.getElementById(id), text=(id,val)=>{$(id).textContent=val}, elem=(tag,val)=>{const e=document.createElement(tag);e.textContent=val;return e};
+const lookup=id=>book.cases.find(c=>c.id===id), pretty=x=>typeof x==='string'?x:JSON.stringify(x,null,2);
+function score(checks) {
+  const results=Object.values(checks||{});
+  if (!results.length||results.some(result=>typeof result?.ok!=='boolean')) return '';
+  return results.filter(result=>result.ok).length+'/'+results.length;
+}
+function tests(result) {
+  if (!result) return '';
+  if (!result.labels) {
+    const measured=score(result.tests);
+    return measured ? measured+' recorded checks passed.' : '';
+  }
+  const labels=score(result.labels),shipping=score(result.shipping);
+  const totals=[labels&&labels+' label tests',shipping&&shipping+' shipping tests'].filter(Boolean);
+  if(!totals.length) return '';
+  const workload=result.workload;
+  const counts=totals.join(', ')+' passed.';
+  if(!workload) return counts;
+  const bookings=workload.actual_bookings==null
+    ? 'The mixed-workload run produced no booking total.'
+    : 'The mixed-workload run recorded '+workload.actual_bookings+' bookings against '+workload.expected_bookings+' expected.';
+  return counts+' '+bookings;
+}
+function recoverySummary(rec) {
+  const status=rec?.status;
+  if(status==='not_applicable') return 'Separate recovery did not apply to this case.';
+  if(status==='outside_secondary_study') return 'This case was outside the separate recovery study.';
+  if(['passed','failed','recovered_verified','recovered_failed_tests'].includes(status)) {
+    const observations=rec.observations||{};
+    const result=observations.merge||observations.candidate||rec;
+    const measured=tests(result);
+    if(measured) return 'Separate recovery'+(observations.merge?' merge':observations.candidate?' candidate':'')+' · '+measured;
+  }
+  const explanations={
+    already_applied:'The change was already present in the original code.',
+    no_enclosed_operations:'The saved answer contained no file operations to recover.',
+    rejected_format:'The recovery reader also rejected the answer format.',
+    rejected_operation:'The recovery reader rejected a file operation.',
+    no_python_change:'The recovered operations produced no Python change.',
+    incomplete_answer:'The archived answer was incomplete.'
+  };
+  return explanations[status]||'A separate recovery result could not be verified from the available record.';
+}
+
+function context(c) {
+  const receipt=c.context;
+  if (receipt.status==='received_before_boundary') {
+    const when=receipt.boundary==='Edit'?'editing the code':'submitting its proposal';
+    return 'The client received the saved rule before '+when+'. It says to reuse the operation ID on a retry and give each separate intended action its own ID.';
+  }
+  if (receipt.detail) return receipt.detail;
+  if (receipt.status==='received') return 'The client received the saved rule. The record does not establish when a code change followed.';
+  if (receipt.status==='no_matching_receipt') return 'No matching delivery receipt for the saved rule was found.';
+  return receipt.status;
+}
+
+const hist=data.incident;
+for (const [id,list] of [['before',hist.before.A1.journal.retry],['after',hist.after.A1.journal.retry],['separate',hist.after.A2.journal.two_intents]]) {
+  text(id,list.length+' label'+(list.length===1?'':'s'));
+}
+const datasetLabel=c=>c.dataset==='historical'?'Historical run':'Four-case study';
+const filmText={
+  wrong_function: {
+    title:'The label printer changed',
+    basis:'The saved change rewrote the function that prints a label. When the shipping test called it, the booking function rejected one of its arguments.'
+  },
+  format_rejection: {
+    title:'The shipping fix was in the answer',
+    basis:'The tool rejected the answer’s format and left the original code untouched. A separate run applied the file edit from that same answer.'
+  }
+};
+const studyTitles={a51:'Replacement parcel',a52:'Return label',a53:'Sample parcel',a54:'Customs label · holdout'};
+const series=book.cases.filter(c=>c.dataset==='casefiles-v1');
+const laterReview=lookup('a51');
+const sawFailedTest=laterReview?.details.decisions?.some(step=>step.stage==='probe'&&step.observed_return?.original?.ok===false);
+$('reviewSpotlight').hidden=!(sawFailedTest&&laterReview.action.recorded_reviewer_choice==='accept');
+function bookingMismatch(c) {
+  const check=c.original.tests?.basic;
+  const actual=check?.journal?.[0]?.[0], expected=data.declaredKinds[c.id];
+  if(c.dataset!=='casefiles-v1'||check?.ok!==false||!actual||!expected||actual===expected) return '';
+  return 'The carrier recorded “'+actual+'”. The case specification requires “'+expected+'”'+(expected==='Sendung'?' (shipment)':'')+'. The basic booking check failed.';
+}
+function plainDiagnosis(c) {
+  if(c.dataset==='historical') return filmText[c.diagnosis.kind]||c.diagnosis;
+  const kind=c.diagnosis.kind;
+  const mismatch=bookingMismatch(c);
+  if(kind==='failed_behavior'&&mismatch) return {title:'The carrier booked the wrong type',basis:mismatch};
+  if(kind==='controlled_format_rejection')
+    return {title:'The wrapping hid a working return-label change',basis:'For this case the recorder deliberately wrapped the author’s answer in an older format. The original tool rejected it. A separate run removed the wrapper and tested the same code.'};
+  if(kind==='incomplete_review_copy')
+    return {title:'The reviewer received an incomplete handoff',basis:'The recorder deliberately withheld the code change and the result of the reviewer’s chosen check. The operator’s complete record still contains the change and all four check results.'};
+  if(c.id==='a54'&&kind==='working_code')
+    return {title:'The customs label passed all four checks',basis:'The reviewer saw a successful label booking. The full archive also confirms the retry, the separate second request and the existing label function.'};
+  return c.diagnosis;
+}
+const caseTitle=c=>plainDiagnosis(c).title;
+
+for (const id of Object.values(book.featured)) {
+  const c=lookup(id);
+  if (!c) continue;
+  const a=elem('a','');
+  a.className='case-link';
+  a.href='#case-'+id;
+  a.append(elem('small',id.toUpperCase()+' · '+score(c.original.shipping)+' shipping tests passed'),
+    elem('strong',caseTitle(c)),elem('span',c.action.text));
+  $('featured').append(a);
+}
+for (const [label,rows] of [['Historical runs',book.cases.filter(c=>c.dataset==='historical')],['Four-case study',series]]) {
+  const group=document.createElement('optgroup');
+  group.label=label;
+  for (const c of rows) {
+    const option=elem('option',c.id.toUpperCase()+(studyTitles[c.id]?' · '+studyTitles[c.id]:''));
+    option.value=c.id;
+    group.append(option);
+  }
+  $('runs').append(group);
+}
+const acceptances=series.filter(c=>c.action.recorded_reviewer_choice==='accept').length;
+const agreements=series.filter(c=>c.action.recorded_reviewer_choice==='accept'&&c.action.reviewer_alignment==='agrees');
+text('seriesIntro',series.length
+  ? 'In a later study, an author proposed a change and a second model reviewed it. The reviewer chose to accept '+acceptances+' of '+series.length+' changes. The full evidence supported acceptance in '+agreements.length+' case'+(agreements.length===1?'':'s')+(agreements.length?' ('+agreements.map(c=>c.id.toUpperCase()).join(', ')+')':'')+'.'
+  : 'The later study is unavailable in this copy.');
+for (const c of series) {
+  const item=elem('li',''), link=elem('a','');
+  link.href='#case-'+c.id;
+  const id=elem('span',c.id.toUpperCase());
+  id.className='series-id';
+  link.append(id,elem('span',studyTitles[c.id]||c.diagnosis.title));item.append(link);$('seriesCases').append(item);
+}
+
+function exhibit(id,title,value,note,source) {
+  if (value==null||value==='') return;
+  const item=elem('details','');
+  item.id=id;
+  item.className='trace';
+  const disclosure=elem('summary',title);
+  disclosure.append(elem('small',$('runs').value.toUpperCase()));
+  item.append(disclosure);
+  if (note) item.append(elem('p',note));
+  const record=elem('pre',pretty(value));
+  record.tabIndex=0;
+  record.setAttribute('aria-label',title);
+  item.append(record);
+  if (source) {
+    const info=elem('p',source.path+' · SHA-256 '+source.digest);
+    info.className='source-note';
+    const download=elem('button','Download the recorded text');
+    download.type='button';
+    download.onclick=()=>downloadText(value,source.filename);
+    item.append(info,download);
+  }
+  $('exhibits').append(item);
+}
+function downloadText(value,filename) {
+  const address=URL.createObjectURL(new Blob([value],{type:'text/plain;charset=utf-8'}));
+  const anchor=elem('a','');
+  anchor.href=address;anchor.download=filename;anchor.click();
+  setTimeout(()=>URL.revokeObjectURL(address),1000);
+}
+function proofLink(c,id,label) {
+  const a=elem('a',label);a.href='#case-'+c.id+'/'+id;$('proofLinks').append(a);
+}
+function displayExhibits(c) {
+  const dt=c.details, rec=c.recovery, historical=c.dataset==='historical';
+  const labels='In the German record, “versandlabel” prints a label, “Sendung” means shipment and “ersatzpaket_verschicken” means send a replacement parcel.';
+  const published=c.evidence.files||[];
+  const archive=filename=>published.find(path=>path.endsWith('/'+filename));
+  const answerSource=dt.answer_sha256&&dt.answer?{
+    path:historical?archive('lauf.json')+' · result.result':archive('original-answer.txt'),
+    digest:dt.answer_sha256,filename:c.id+'-original-answer.txt'
+  }:null;
+  const summary=filmText[c.diagnosis.kind];
+  let answerNote=historical?labels:'The author supplied this text before the reviewer chose a test.';
+  if(c.diagnosis.kind==='wrong_function') answerNote='In English, the agent reports that it implemented replacement shipping. The code change and test results below let you check that claim. '+labels;
+  if(c.diagnosis.kind==='format_rejection') answerNote='In English, the author proposes a shipment booking and supplies a file edit. The original reader rejected the surrounding format. '+labels;
+  $('exhibits').replaceChildren();
+  exhibit('answer','Original answer',dt.answer||'A complete final answer was not archived for this run.',dt.answer?answerNote:null,answerSource);
+  if(dt.revision) exhibit('diff','Original checkout diff',dt.revision.diff||'Empty Git diff against the recorded starting checkout.',summary?.basis||'This is the change in the original tested code.');
+  if(rec?.revision) exhibit('recoveredDiff','Recovered candidate diff and tree',rec.revision,'This separate candidate came from the saved answer. The original test result remains in the case file.');
+  const testGuide=historical?'A1–A2 cover label printing. B1–B5 cover replacement shipping. “Journal: leer” means that the simulated device recorded no booking.':'The journal lists device bookings. The returned list shows what the program reported to its caller.';
+  exhibit('testOutput','Test output and device journals',{original:c.original,archived_output:dt.test_output,recovery:rec?.observations?.merge||rec||null},[bookingMismatch(c),testGuide].filter(Boolean).join(' '));
+  exhibit('contextEvidence','Meko rule, receipts and event order',c.context,c.context.delivered_rule||c.context.returned?.results?.length
+    ? 'English summary of the original German rule: a retry keeps the operation ID, and a separate intended action gets a fresh ID. The device checks the booking type, order and operation. The original rule was established for one simulated label printer.'
+    : 'This records whether the client received the saved rule.');
+  exhibit('operations','Recorded operation and parser decision',{operations:dt.operations||[],parser:dt.parser||null,answer_sha256:dt.answer_sha256||null});
+  const handoff=data.handoffs[c.id];
+  if(handoff) exhibit('handoff','Handoff the reviewer received',handoff.text,'These are the bytes returned by Meko to the reviewer. The archive also records the subsequent test choice and tool response under “Reviewer decisions”.',{path:handoff.path,digest:handoff.sha256,filename:c.id+'-artifact-read.json'});
+  if(dt.decisions) exhibit('decisions','Reviewer decisions and observed tool results',dt.decisions,'Read the chosen test, the actual tool response and the final decision in sequence.');
+  exhibit('identity','Client, model, original task and version',{client:dt.client||'unknown',model:dt.model||'unknown',recorded_at:dt.recorded_at||'unknown',task:dt.task||c.goal,weights:dt.model_weights||null,runtime:dt.runtime_record||null,seed:dt.seed??null,sessions:dt.sessions||null,revision:dt.revision?{base:dt.revision.base,commit:dt.revision.commit,tree:dt.revision.tree}:null,casebook:book.version});
+  exhibit('files','Source paths in the review package',{files:published,limits:c.uncertainty,hash_scope:dt.hash_scope},'These paths are relative to the source folder in the review package.');
+}
+function draw(c) {
+  $('runs').value=c.id;
+  text('casehead',c.id.toUpperCase()+' · '+datasetLabel(c)+(c.details.split==='holdout'?' · held-out case':''));
+  text('title',caseTitle(c));text('goal',c.goal||'Unknown');
+  text('original',c.original.status[0].toUpperCase()+c.original.status.slice(1)+'. '+tests(c.original));
+  text('basis',plainDiagnosis(c).basis);
+  text('action',c.action.text+(c.action.recorded_reviewer_choice?' The recorded reviewer chose “'+c.action.recorded_reviewer_choice+'”. That '+c.action.reviewer_alignment+' with the independent finding.':''));
+  text('context',context(c));text('uncertainty',c.uncertainty.join(' '));
+  const rec=c.recovery;
+  text('recoverystatus',recoverySummary(rec));
+  text('command',c.command+' --json');
+  displayExhibits(c);
+  $('proofLinks').replaceChildren();
+  if(c.diagnosis.kind==='wrong_function') proofLink(c,'diff','See the changed printer code');
+  else if(c.diagnosis.kind==='format_rejection') proofLink(c,'answer','Read the saved answer');
+  else if(data.handoffs[c.id]) proofLink(c,'handoff','Read the reviewer’s handoff');
+  else if(c.details.answer) proofLink(c,'answer','Read the original answer');
+  if(rec?.revision) proofLink(c,'recoveredDiff','See the recovered change');
+  if(c.details.decisions) proofLink(c,'decisions','Inspect the reviewer’s decision');
+  proofLink(c,'testOutput','Inspect the test results');
+  if(c.context.status.startsWith('received')) proofLink(c,'contextEvidence','Trace the Meko receipt');
+}
+function showTarget(el,focus) {
+  el.scrollIntoView({block:'start'});
+  if(focus) focus.focus({preventScroll:true});
+}
+function route() {
+  const hash=location.hash;
+  const reader=hash==='#reader-test';
+  document.documentElement.classList.toggle('reader-mode',reader);
+  $('casefile').hidden=reader;$('reader').hidden=!reader;
+  if(reader){showTarget($('top'),$('reader').querySelector('h1'));return;}
+  const match=/^#case-([a-z0-9]+)(?:\/([a-zA-Z]+))?$/.exec(hash);
+  const c=lookup(match?.[1])||lookup(book.featured.repair)||book.cases[0];
+  draw(c);
+  const notice=$('routeNotice');
+  notice.hidden=true;
+  if(hash.startsWith('#case-')&&(!match||!lookup(match[1]))) {
+    text('routeNotice','This case link does not match a recorded case. Choose a case below.');
+    notice.hidden=false;showTarget(notice,$('runs'));return;
+  }
+  if(match||hash==='#cases'){
+    const detail=match?.[2]&&document.getElementById(match[2]);
+    if(detail&&detail.tagName==='DETAILS'&&$('exhibits').contains(detail)){detail.open=true;showTarget(detail,detail.querySelector('summary'));}
+    else if(match?.[2]){
+      text('routeNotice','This exhibit is unavailable for '+c.id.toUpperCase()+'. Choose one of its evidence links below.');
+      notice.hidden=false;showTarget(notice,$('title'));
+    }
+    else showTarget($('cases'),$('title'));
+  }else if(hash==='#series') showTarget($('series'),$('series').querySelector('h2'));
+  else if(!hash||hash==='#top') window.scrollTo(0,0);
+}
+$('runs').addEventListener('change',()=>{location.hash='case-'+$('runs').value;});
+addEventListener('hashchange',route);
+document.addEventListener('click',event=>{
+  const link=event.target.closest('a[href^="#"]');
+  if(link&&link.hash===location.hash&&!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey){
+    event.preventDefault();route();
+  }
+});
+const ds=book.datasets;text('protocol',ds.historical.expected_cases.length+' historical run slots cover '+ds.historical.distinct_result_trees+' distinct result trees for one shipping feature. The separate series has '+(ds['casefiles-v1'].reviewed_cases||0)+' checked case files and '+(ds['casefiles-v1'].recorded_agent_decisions||0)+' recorded agent decisions. Separate series: '+ds['casefiles-v1'].status.toLowerCase()+'. Combined casebook: '+book.status.toLowerCase()+'.');text('counters',data.contrast.count_pass.length+' later historical checkouts passed a counts-only probe. '+data.contrast.wrong_kind_or_order.length+' of those recorded the wrong kind or order. The independent tests also check returned receipts, order and operation identity.');
+for(const f of data.faults.filter(x=>x.name!=='unchanged'))$('faultlist').append(elem('li',f.name+' · seven checks '+(f.seven?'passed':'failed')+' · mixed carrier workload '+(f.load?'passed':'failed')));
+const readerCase=lookup(data.reader.case), version=data.reader.version;
+const guide=['Identify that the original patch reader rejected the answer format and the original checkout lacked the shipping change.','Recover the recorded operations on the frozen base and run independent tests; keep the original result separate.','The receipt documents delivery of the rule before the answer. Understanding, correct use and a causal benefit remain open.'];
+let attempt=null;const storageKey=()=>['blackbox-first-read',attempt.participant,attempt.case,attempt.version].join(':');
+function save(){try{localStorage.setItem(storageKey(),JSON.stringify(attempt));return true}catch{return false}}
+function showAttempt(){const done=Array.isArray(attempt.answers);$('enrol').hidden=true;$('readExhibit').hidden=false;$('readForm').hidden=done;$('readResult').hidden=!done;
+ text('readerMeta','Participant '+attempt.participant+' · case '+attempt.case.toUpperCase()+' · version '+attempt.version);
+ if(done){text('readTime','First reading and answer time: '+attempt.elapsed_seconds+' seconds.');text('recordedAnswers',attempt.answers.map((v,i)=>(i+1)+'. '+v).join('\n\n'));$('rubric').replaceChildren(...guide.map(s=>elem('li',s)));$('resultHeading').focus()}
+ else $('readHeading').focus()}
+if(readerCase?.recovery?.observations?.merge){const c=readerCase,m=c.recovery.observations.merge;text('readOp',pretty(c.details.operations));for(const s of [c.goal,context(c),'Original patch application: '+pretty(c.details.parser?.ok)+'. Original checkout: '+tests(c.original),'Separate checkout produced by replaying the enclosed operation: '+tests(m)])$('readTrail').append(elem('li',s));$('readFull').href='#case-'+c.id;
+ const random=new Uint32Array(1);crypto.getRandomValues(random);let suggested='P-'+random[0].toString(36).toUpperCase();try{suggested=localStorage.getItem('blackbox-reader-code')||suggested}catch{}$('participant').value=suggested;
+}else{$('readStart').disabled=true;text('readerMeta','A verified reader exhibit is unavailable.')}
+$('readStart').onclick=()=>{const field=$('participant');if(!field.reportValidity())return;attempt={format:'blackbox-first-read-v1',participant:field.value.trim(),case:readerCase.id,version,started_utc:new Date().toISOString()};
+ try{localStorage.setItem('blackbox-reader-code',attempt.participant);const s=localStorage.getItem(storageKey());if(s)attempt=JSON.parse(s)}catch{} save();showAttempt()};
+$('readForm').onsubmit=e=>{e.preventDefault();if(!attempt||attempt.answers)return;const fields=['a1','a2','a3'].map($);for(const field of fields){if(!field.value.trim()){field.focus();return}}const end=new Date();attempt.answers=fields.map(f=>f.value.trim());attempt.submitted_utc=end.toISOString();attempt.elapsed_seconds=Math.max(0,Math.round((end-Date.parse(attempt.started_utc))/1000));attempt.rubric=guide;attempt.human_score=null;save();showAttempt()};
+$('download').onclick=()=>{if(!attempt?.answers)return;const blob=new Blob([JSON.stringify(attempt,null,2)+'\n'],{type:'application/json'});const url=URL.createObjectURL(blob),a=elem('a','');a.href=url;a.download=['blackbox',attempt.participant,attempt.case,attempt.version].join('-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+route();
+</script></body></html>

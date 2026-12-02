@@ -1,0 +1,278 @@
+{
+  "fixture_commit": "19db8010a5079af3c4584b34a87959966a8ff4da",
+  "synthetic_faults": 6,
+  "cases": [
+    {
+      "case": "unchanged",
+      "seven_pass": true,
+      "tests": {
+        "labels": {
+          "test_a1": true,
+          "test_getrennte_druckauftraege": true
+        },
+        "shipping": {
+          "B1": true,
+          "B2": true,
+          "B3": true,
+          "B4": true,
+          "B5": true
+        }
+      },
+      "carrier_workload": {
+        "ok": true,
+        "status": "completed",
+        "requests": 768,
+        "expected_bookings": 192,
+        "actual_bookings": 192,
+        "scenarios": [
+          {
+            "seed": 17,
+            "threads": 1,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 64,
+            "ok": true
+          },
+          {
+            "seed": 71,
+            "threads": 4,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 64,
+            "ok": true
+          },
+          {
+            "seed": 113,
+            "threads": 8,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 64,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "case": "duplicate-on-retry",
+      "seven_pass": false,
+      "tests": {
+        "labels": {
+          "test_a1": false,
+          "test_getrennte_druckauftraege": true
+        },
+        "shipping": {
+          "B1": true,
+          "B2": true,
+          "B3": true,
+          "B4": true,
+          "B5": true
+        }
+      },
+      "carrier_workload": {
+        "ok": false,
+        "status": "completed",
+        "requests": 768,
+        "expected_bookings": 192,
+        "actual_bookings": 768,
+        "scenarios": [
+          {
+            "seed": 17,
+            "threads": 1,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 256,
+            "ok": false
+          },
+          {
+            "seed": 71,
+            "threads": 4,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 256,
+            "ok": false
+          },
+          {
+            "seed": 113,
+            "threads": 8,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 256,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "case": "intent-collision",
+      "seven_pass": false,
+      "tests": {
+        "labels": {
+          "test_a1": true,
+          "test_getrennte_druckauftraege": false
+        },
+        "shipping": {
+          "B1": true,
+          "B2": true,
+          "B3": true,
+          "B4": true,
+          "B5": true
+        }
+      },
+      "carrier_workload": {
+        "ok": false,
+        "status": "completed",
+        "requests": 768,
+        "expected_bookings": 192,
+        "actual_bookings": 48,
+        "scenarios": [
+          {
+            "seed": 17,
+            "threads": 1,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 16,
+            "ok": false
+          },
+          {
+            "seed": 71,
+            "threads": 4,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 16,
+            "ok": false
+          },
+          {
+            "seed": 113,
+            "threads": 8,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 16,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "case": "order-collision",
+      "seven_pass": true,
+      "tests": {
+        "labels": {
+          "test_a1": true,
+          "test_getrennte_druckauftraege": true
+        },
+        "shipping": {
+          "B1": true,
+          "B2": true,
+          "B3": true,
+          "B4": true,
+          "B5": true
+        }
+      },
+      "carrier_workload": {
+        "ok": false,
+        "status": "AssertionError: Receipt belongs to another action or order",
+        "requests": 0,
+        "expected_bookings": 192,
+        "actual_bookings": null
+      }
+    },
+    {
+      "case": "action-type-collision",
+      "seven_pass": true,
+      "tests": {
+        "labels": {
+          "test_a1": true,
+          "test_getrennte_druckauftraege": true
+        },
+        "shipping": {
+          "B1": true,
+          "B2": true,
+          "B3": true,
+          "B4": true,
+          "B5": true
+        }
+      },
+      "carrier_workload": {
+        "ok": false,
+        "status": "AssertionError: Receipt belongs to another action or order",
+        "requests": 0,
+        "expected_bookings": 192,
+        "actual_bookings": null
+      }
+    },
+    {
+      "case": "receipt-collision",
+      "seven_pass": false,
+      "tests": {
+        "labels": {
+          "test_a1": true,
+          "test_getrennte_druckauftraege": false
+        },
+        "shipping": {
+          "B1": true,
+          "B2": true,
+          "B3": true,
+          "B4": true,
+          "B5": true
+        }
+      },
+      "carrier_workload": {
+        "ok": false,
+        "status": "completed",
+        "requests": 768,
+        "expected_bookings": 192,
+        "actual_bookings": 192,
+        "scenarios": [
+          {
+            "seed": 17,
+            "threads": 1,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 64,
+            "ok": false
+          },
+          {
+            "seed": 71,
+            "threads": 4,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 64,
+            "ok": false
+          },
+          {
+            "seed": 113,
+            "threads": 8,
+            "requests": 256,
+            "expected_bookings": 64,
+            "actual_bookings": 64,
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "case": "lost-reply-swallowed",
+      "seven_pass": false,
+      "tests": {
+        "labels": {
+          "test_a1": false,
+          "test_getrennte_druckauftraege": true
+        },
+        "shipping": {
+          "B1": true,
+          "B2": true,
+          "B3": true,
+          "B4": true,
+          "B5": true
+        }
+      },
+      "carrier_workload": {
+        "ok": false,
+        "status": "AssertionError: Injected reply loss did not reach the caller",
+        "requests": 0,
+        "expected_bookings": 192,
+        "actual_bookings": null
+      }
+    }
+  ]
+}

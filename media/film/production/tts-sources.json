@@ -1,0 +1,18 @@
+[
+  {
+    "tag": "v2.0.3",
+    "asset": "sherpa-onnx-v2.0.3-osx-universal2-shared.tar.bz2",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.3/sherpa-onnx-v2.0.3-osx-universal2-shared.tar.bz2",
+    "bytes": 46933788,
+    "sha256": "563e084981190996f3f5620000b1c62447182ff01ff39dea1158df9dc4fd229c",
+    "release_digest": "sha256:563e084981190996f3f5620000b1c62447182ff01ff39dea1158df9dc4fd229c"
+  },
+  {
+    "tag": "tts-models",
+    "asset": "kokoro-int8-multi-lang-v1_0.tar.bz2",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_0.tar.bz2",
+    "bytes": 132353410,
+    "sha256": "72c347230107ef8a31098ec4d468a605244beef5f1ed00db97efa13518800653",
+    "release_digest": "sha256:72c347230107ef8a31098ec4d468a605244beef5f1ed00db97efa13518800653"
+  }
+]

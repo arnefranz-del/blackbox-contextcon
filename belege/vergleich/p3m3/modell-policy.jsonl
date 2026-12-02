@@ -1,0 +1,2 @@
+{"completed_searches": 0, "answered_call_ids": [], "from_tools": 1, "to_tools": 1, "history_sha256": "b3c4689616ee967ea1ca4ae13e8457c89d078cb9d9b842ad51e78c28e41c2cd0", "request_index": 1, "endpoint": "/v1/messages", "upstream_status": 200}
+{"completed_searches": 1, "answered_call_ids": ["sPx3k7B6wo1Oka4d1M0XTI8lOw1oPqFg"], "from_tools": 1, "to_tools": 0, "history_sha256": "560a1dc9869d9d10ad2c17a2d3bcd36121315a2525cb8af0417e894606ca1743", "request_index": 2, "endpoint": "/v1/messages", "upstream_status": 200}

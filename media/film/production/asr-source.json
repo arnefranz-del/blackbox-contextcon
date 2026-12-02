@@ -1,0 +1,8 @@
+{
+  "tag": "asr-models",
+  "asset": "sherpa-onnx-whisper-tiny.en.tar.bz2",
+  "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-tiny.en.tar.bz2",
+  "bytes": 118071777,
+  "sha256": "2bd6cf965c8bb3e068ef9fa2191387ee63a9dfa2a4e37582a8109641c20005dd",
+  "release_digest": null
+}

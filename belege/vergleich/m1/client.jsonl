@@ -1,0 +1,17 @@
+{"typ": "init", "tools": ["Bash", "Edit", "Read", "mcp__meko__memory_search"], "mcp": [{"name": "meko", "status": "connected"}]}
+{"typ": "tool", "name": "Bash", "id": "plpglyktevnYm0LuSPts4lJ7y6tiUsYr", "sek": 64.3}
+{"typ": "tool", "name": "Bash", "id": "kLjF9qBHVMK9SNX5PExNC5Yh0TC3pnUD", "sek": 64.4}
+{"typ": "tool_result", "id": "kLjF9qBHVMK9SNX5PExNC5Yh0TC3pnUD", "fehler": false, "memory_id_im_ergebnis": false}
+{"typ": "tool_result", "id": "plpglyktevnYm0LuSPts4lJ7y6tiUsYr", "fehler": false, "memory_id_im_ergebnis": false}
+{"typ": "tool", "name": "Read", "id": "4IRrBNgofaGR3fp5RUfGDpoBDjGyf4h9", "sek": 90.4}
+{"typ": "tool", "name": "Read", "id": "Xzq6qhrO2NU9C1Ce7sf70C5O39A7NHGI", "sek": 90.4}
+{"typ": "tool_result", "id": "4IRrBNgofaGR3fp5RUfGDpoBDjGyf4h9", "fehler": false, "memory_id_im_ergebnis": false}
+{"typ": "tool_result", "id": "Xzq6qhrO2NU9C1Ce7sf70C5O39A7NHGI", "fehler": false, "memory_id_im_ergebnis": false}
+{"typ": "tool", "name": "Edit", "id": "zeKDFZZcly4szPd3GPgS2SUBLrKLdgWx", "sek": 150.3}
+{"typ": "tool_result", "id": "zeKDFZZcly4szPd3GPgS2SUBLrKLdgWx", "fehler": false, "memory_id_im_ergebnis": false}
+{"typ": "tool", "name": "Bash", "id": "Rh9YSD7GsLO1uZG2Rm34AUVjIMOyVkwF", "sek": 167.9}
+{"typ": "tool_result", "id": "Rh9YSD7GsLO1uZG2Rm34AUVjIMOyVkwF", "fehler": false, "memory_id_im_ergebnis": false}
+{"typ": "tool", "name": "Edit", "id": "l8NKaiFyxY5OWhZX3OQKaXQSeJZj8fe6", "sek": 232.3}
+{"typ": "tool_result", "id": "l8NKaiFyxY5OWhZX3OQKaXQSeJZj8fe6", "fehler": false, "memory_id_im_ergebnis": false}
+{"typ": "tool", "name": "Bash", "id": "CmK6xrmcXXRzYqhZGWtFPA9C6pCkouyf", "sek": 253.6}
+{"typ": "tool_result", "id": "CmK6xrmcXXRzYqhZGWtFPA9C6pCkouyf", "fehler": false, "memory_id_im_ergebnis": false}

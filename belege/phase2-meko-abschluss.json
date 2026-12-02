@@ -1,0 +1,18 @@
+{
+  "service": "Meko Cloud",
+  "stored": "artifact_put",
+  "recovered": "artifact_get",
+  "fresh_read_conversation": true,
+  "content_hash": "356aec72aad91b5b594146610ccf1f9925fa6397e7ed6137551b8238cb133743",
+  "bytes": 12357,
+  "write": {
+    "conversation_id": "fb232aa0b17046cb9af77154d9a4e197",
+    "utc": "2026-11-27T20:40:47.979795+00:00",
+    "acknowledged_hash": "356aec72aad91b5b594146610ccf1f9925fa6397e7ed6137551b8238cb133743"
+  },
+  "read": {
+    "conversation_id": "11dbd070e5f643aa844164359d54bf6a",
+    "utc": "2026-11-27T20:40:51.802497+00:00"
+  },
+  "file": "phase2-release-record.json"
+}

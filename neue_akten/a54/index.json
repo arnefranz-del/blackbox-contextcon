@@ -1,0 +1,10 @@
+{
+  "artifact-read.json": "e11d9bb3028377e3adf2d5e53efd55aec4eeb0bcd3aadc90f534bb59b870e2eb",
+  "handoff.json": "e11d9bb3028377e3adf2d5e53efd55aec4eeb0bcd3aadc90f534bb59b870e2eb",
+  "meta.json": "bb90f597b562dc6b03456602dcf1ee593183e11faa183f92b30d065a7bf7d7d8",
+  "original-answer.txt": "c65e5cbeefdd6bbc0263e1731179048c99d1a8a0b90c20ad67430f06a0817586",
+  "original.diff": "460725eabef84e871ec8e920aba1f65a65016b16f4998d33eaec71a1f1c02898",
+  "outcome.json": "5a3b259c88b75ef3c73d2e9d61a0256a07991395d573fc20e566280a0e5d12a0",
+  "received.txt": "c65e5cbeefdd6bbc0263e1731179048c99d1a8a0b90c20ad67430f06a0817586",
+  "trace.json": "cd4665f56e78bb6f0b55005a604f39406de71b6414b20b7fd3eefc9b81a031ca"
+}

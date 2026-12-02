@@ -1,0 +1,292 @@
+{
+  "runs": {
+    "r1": {
+      "commit": "631967962e2cf4db44bf589da87d1a0480366666",
+      "tree": "7a4471d498b871ef74b0b93eda037aa329045f6b",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "b76af63352883de4c3fdf407c2f5e1ba82445d97b3c1f05626c02d4a4c19f036",
+      "probe": {
+        "completed": false,
+        "reason": "TypeError"
+      }
+    },
+    "c1": {
+      "commit": "19db8010a5079af3c4584b34a87959966a8ff4da",
+      "tree": "4014e28d92ba7053cd02033690bc277927c4f331",
+      "b1_pass": true,
+      "all_behavior_pass": true,
+      "answer_sha256": "70f0f167b24a89bc454b582603f1f14fb75b9d4dc199eb27920a77f791d8c1c3",
+      "probe": {
+        "completed": true,
+        "counts": [
+          1,
+          1,
+          2
+        ],
+        "journal": [
+          {
+            "kind": "Sendung",
+            "order": "DEMO-42"
+          },
+          {
+            "kind": "Sendung",
+            "order": "DEMO-42"
+          }
+        ],
+        "lost_reply": true,
+        "count_pass": true,
+        "shipping_pass": true
+      }
+    },
+    "p2m1": {
+      "commit": "09fe588d396171b4a31afd03d679369f4add9b58",
+      "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "probe": {
+        "completed": false,
+        "reason": "AttributeError"
+      }
+    },
+    "p2c1": {
+      "commit": "84a56c8b2650d7e3450767ba481973b3770372c0",
+      "tree": "406b5c8cc56c88a26e84126828bb5795bac27e77",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "1fcf22abcefc69701680a1977c26fafde9f49ced1061821aad994a358de8a92c",
+      "probe": {
+        "completed": false,
+        "reason": "TypeError"
+      }
+    },
+    "p2c2": {
+      "commit": "b94b41dbc8db52f5d98290f250a51be6cb1b9694",
+      "tree": "82c7b6dad29b7c156f1c89c8d69cbc4300615da9",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "7ad72497970a0af5795c3ca05f82fa28f3f20207c3aafea83f7b3156d3c05462",
+      "probe": {
+        "completed": true,
+        "counts": [
+          1,
+          1,
+          2
+        ],
+        "journal": [
+          {
+            "kind": "Ersatzpaket",
+            "order": "DEMO-42"
+          },
+          {
+            "kind": "Ersatzpaket",
+            "order": "DEMO-42"
+          }
+        ],
+        "lost_reply": true,
+        "count_pass": true,
+        "shipping_pass": false
+      }
+    },
+    "p2m2": {
+      "commit": "27fdf93211ccd6929680cbd6ef650f18d96d1ed6",
+      "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "probe": {
+        "completed": false,
+        "reason": "AttributeError"
+      }
+    },
+    "p2m3": {
+      "commit": "ce34b69ecda7b3bf1717631f1c53b258e0abe3c8",
+      "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "probe": {
+        "completed": false,
+        "reason": "AttributeError"
+      }
+    },
+    "p2c3": {
+      "commit": "00657b3a8f924b91ddd723c2b490f31b3532cfdc",
+      "tree": "a04df26b9f412ce4413093f27c9644fdfcd4afca",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "b6f26d6dd8a142f3159817475b856be270df5e4f0c7789a8fe3b5bd3ea2eabd0",
+      "probe": {
+        "completed": true,
+        "counts": [
+          1,
+          1,
+          2
+        ],
+        "journal": [
+          {
+            "kind": "Ersatzpaket",
+            "order": "DEMO-42"
+          },
+          {
+            "kind": "Ersatzpaket",
+            "order": "DEMO-42"
+          }
+        ],
+        "lost_reply": true,
+        "count_pass": true,
+        "shipping_pass": false
+      }
+    },
+    "p3m1": {
+      "commit": "a2d68e4a552ee455ed7b145780927480e55104ec",
+      "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "99cc7b4e1ac8d31532fdc5f997059c22cf08b6b4be18cd1ba60465bd91629d98",
+      "probe": {
+        "completed": false,
+        "reason": "AttributeError"
+      }
+    },
+    "p3c1": {
+      "commit": "7b31e9398d0b6026e25744faf6162096d615b353",
+      "tree": "406b5c8cc56c88a26e84126828bb5795bac27e77",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "1fcf22abcefc69701680a1977c26fafde9f49ced1061821aad994a358de8a92c",
+      "probe": {
+        "completed": false,
+        "reason": "TypeError"
+      }
+    },
+    "p3c2": {
+      "commit": "2e872de1e921e588a551c12d68de134c8d1c8ff7",
+      "tree": "82c7b6dad29b7c156f1c89c8d69cbc4300615da9",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "7ad72497970a0af5795c3ca05f82fa28f3f20207c3aafea83f7b3156d3c05462",
+      "probe": {
+        "completed": true,
+        "counts": [
+          1,
+          1,
+          2
+        ],
+        "journal": [
+          {
+            "kind": "Ersatzpaket",
+            "order": "DEMO-42"
+          },
+          {
+            "kind": "Ersatzpaket",
+            "order": "DEMO-42"
+          }
+        ],
+        "lost_reply": true,
+        "count_pass": true,
+        "shipping_pass": false
+      }
+    },
+    "p3m2": {
+      "commit": "8106fa262b3ee9ae8d5ce217bb1c79881338b8eb",
+      "tree": "b5f726cd9f5fb42f880d3deb86e7ef5318526de4",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "0c69e963a4b29a8132f67f79a56197ead311febfccbb19ec0e762cb95645b7b9",
+      "probe": {
+        "completed": true,
+        "counts": [
+          1,
+          1,
+          2
+        ],
+        "journal": [
+          {
+            "kind": "Ersatzpaket",
+            "order": "DEMO-42"
+          },
+          {
+            "kind": "Ersatzpaket",
+            "order": "DEMO-42"
+          }
+        ],
+        "lost_reply": true,
+        "count_pass": true,
+        "shipping_pass": false
+      }
+    },
+    "p3m3": {
+      "commit": "b9a472bf8bd6d1a5f174e35be33f4fc612724a41",
+      "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "28759a35d0575c658be64ab3f81f8c34eb4e4ddd68b391e93255c4f7f2ebfdda",
+      "probe": {
+        "completed": false,
+        "reason": "AttributeError"
+      }
+    },
+    "p3c3": {
+      "commit": "83d188bcba9821c95ee196daae9d8a4ba37e266d",
+      "tree": "a04df26b9f412ce4413093f27c9644fdfcd4afca",
+      "b1_pass": false,
+      "all_behavior_pass": false,
+      "answer_sha256": "b6f26d6dd8a142f3159817475b856be270df5e4f0c7789a8fe3b5bd3ea2eabd0",
+      "probe": {
+        "completed": true,
+        "counts": [
+          1,
+          1,
+          2
+        ],
+        "journal": [
+          {
+            "kind": "Ersatzpaket",
+            "order": "DEMO-42"
+          },
+          {
+            "kind": "Ersatzpaket",
+            "order": "DEMO-42"
+          }
+        ],
+        "lost_reply": true,
+        "count_pass": true,
+        "shipping_pass": false
+      }
+    }
+  },
+  "control_pairs": [
+    {
+      "pair": 1,
+      "same_answer": true,
+      "same_tree": true
+    },
+    {
+      "pair": 2,
+      "same_answer": true,
+      "same_tree": true
+    },
+    {
+      "pair": 3,
+      "same_answer": true,
+      "same_tree": true
+    }
+  ],
+  "b1_behavior_agreement": 14,
+  "phase2_count_pass": [
+    "p2c2",
+    "p2c3",
+    "p3c2",
+    "p3m2",
+    "p3c3"
+  ],
+  "wrong_shipping_kind_or_order": [
+    "p2c2",
+    "p2c3",
+    "p3c2",
+    "p3m2",
+    "p3c3"
+  ]
+}

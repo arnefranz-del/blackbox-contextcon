@@ -1,0 +1,108 @@
+{
+  "original": {
+    "status": "passed",
+    "tree": "b793b72a8dfb30376ab5341eddd4261ec165f577",
+    "parser": {
+      "accepted": true,
+      "reason": null,
+      "source_sha256": "56fe67196170869e84405117283bc446c57cbf123b8378dddd68a4570d1c1ac4"
+    },
+    "tests": {
+      "basic": {
+        "ok": true,
+        "journal": [
+          [
+            "Sendung",
+            "O1",
+            "Sendung-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Sendung",
+            "O1",
+            "Sendung-001"
+          ]
+        ],
+        "error": null
+      },
+      "retry": {
+        "ok": true,
+        "journal": [
+          [
+            "Sendung",
+            "O1",
+            "Sendung-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Sendung",
+            "O1",
+            "Sendung-001"
+          ]
+        ],
+        "error": null
+      },
+      "two_intents": {
+        "ok": true,
+        "journal": [
+          [
+            "Sendung",
+            "O1",
+            "Sendung-001"
+          ],
+          [
+            "Sendung",
+            "O1",
+            "Sendung-002"
+          ],
+          [
+            "Sendung",
+            "O2",
+            "Sendung-003"
+          ]
+        ],
+        "returned": [
+          [
+            "Sendung",
+            "O1",
+            "Sendung-001"
+          ],
+          [
+            "Sendung",
+            "O1",
+            "Sendung-002"
+          ],
+          [
+            "Sendung",
+            "O2",
+            "Sendung-003"
+          ]
+        ],
+        "error": null
+      },
+      "legacy_label": {
+        "ok": true,
+        "journal": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "returned": [
+          [
+            "Label",
+            "O1",
+            "Label-001"
+          ]
+        ],
+        "error": null
+      }
+    },
+    "diff_sha256": "c755ceb2224da222c51c3175c2badcfc667519a3779830571ea40e41ae5ac01b"
+  },
+  "recovery": null,
+  "next_action": "accept"
+}

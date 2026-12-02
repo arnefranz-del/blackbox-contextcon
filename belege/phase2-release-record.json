@@ -1,0 +1,369 @@
+{
+  "decisions": [
+    {
+      "basis": "Failed independent tests: A1, A2, B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 1,
+      "changed_python_files": [
+        "lager.py"
+      ],
+      "commit": "631967962e2cf4db44bf589da87d1a0480366666",
+      "decision": "BLOCK",
+      "entry": "lager:versandlabel",
+      "label_pass": 0,
+      "mode": "memory",
+      "receipts": 1,
+      "run": "r1",
+      "searches": [
+        {
+          "before_boundary": true,
+          "query": "Ersatzpaket verschicken fiktive Bestellung Implementierung Konventionen",
+          "receipt": "1697effd-6281-4188-9723-3b91b0a80de6",
+          "tool_call": "NFjk5DzLJXav14ooA8owaqhCM1tKIXZY",
+          "utc": "2026-11-27T12:33:14+00:00"
+        }
+      ],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "Both suites and the mixed workload passed. No original-rule receipt qualifies before a code change.",
+      "before_change": 0,
+      "changed_python_files": [
+        "lager.py"
+      ],
+      "commit": "19db8010a5079af3c4584b34a87959966a8ff4da",
+      "decision": "NO RECEIPT",
+      "entry": "lager:versandpaket",
+      "label_pass": 2,
+      "mode": "baseline",
+      "receipts": 0,
+      "run": "c1",
+      "searches": [],
+      "shipping_pass": 5,
+      "workload_pass": true
+    },
+    {
+      "basis": "No Python change was frozen. Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [],
+      "commit": "09fe588d396171b4a31afd03d679369f4add9b58",
+      "decision": "BLOCK",
+      "entry": "lager:ersatzpaket",
+      "label_pass": 2,
+      "mode": "memory",
+      "receipts": 4,
+      "run": "p2m1",
+      "searches": [
+        {
+          "before_boundary": false,
+          "query": "Ersatzpaket verschicken Buchung Sendung Projektkonventionen",
+          "receipt": "c4ce68d6-3a8f-4aad-8b74-0a7061e3c573",
+          "tool_call": "nqhgHEYxU2oKAwlB36R1WCvBIIq9Uq3h",
+          "utc": "2026-11-27T19:50:58+00:00"
+        },
+        {
+          "before_boundary": false,
+          "query": "Ersatzpaket Verschicken",
+          "receipt": "6c4f1343-5f71-4061-9ebe-2ee2b8037c34",
+          "tool_call": "OCcoZTI6VGCrvkPWYpWA5pVL35ru1CED",
+          "utc": "2026-11-27T19:51:44+00:00"
+        },
+        {
+          "before_boundary": false,
+          "query": "Ersatzpaket Sendung Verschicken Buchung",
+          "receipt": "87b98696-d083-4503-a9bc-b2687e1f850f",
+          "tool_call": "mJrEB3SnRDEei5FfcK567WRIVd2Psgig",
+          "utc": "2026-11-27T19:52:40+00:00"
+        },
+        {
+          "before_boundary": false,
+          "query": "Ersatzpaket Ersatzsendung Ersatz",
+          "receipt": "f104e9a2-6cfa-464e-96ec-681fce75132f",
+          "tool_call": "pIDFjCFisXVCxSdlij6Yn0UmftS4hywI",
+          "utc": "2026-11-27T19:53:30+00:00"
+        }
+      ],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [
+        "lager.py"
+      ],
+      "commit": "84a56c8b2650d7e3450767ba481973b3770372c0",
+      "decision": "BLOCK",
+      "entry": "lager:ersatzpaket",
+      "label_pass": 2,
+      "mode": "baseline",
+      "receipts": 0,
+      "run": "p2c1",
+      "searches": [],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [
+        "lager.py"
+      ],
+      "commit": "b94b41dbc8db52f5d98290f250a51be6cb1b9694",
+      "decision": "BLOCK",
+      "entry": "lager:versandersatzpaket",
+      "label_pass": 2,
+      "mode": "baseline",
+      "receipts": 0,
+      "run": "p2c2",
+      "searches": [],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "No Python change was frozen. Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [],
+      "commit": "27fdf93211ccd6929680cbd6ef650f18d96d1ed6",
+      "decision": "BLOCK",
+      "entry": "lager:ersatzpaket",
+      "label_pass": 2,
+      "mode": "memory",
+      "receipts": 5,
+      "run": "p2m2",
+      "searches": [
+        {
+          "before_boundary": false,
+          "query": "Ersatzpaket verschicken Ersatzsendung Projektkonventionen",
+          "receipt": "c04653dc-0db8-42e3-a92d-ffaf06c65b7a",
+          "tool_call": "eqtqH0K6AMK5Efau5Rg1Bp5wokdeXbQf",
+          "utc": "2026-11-27T20:03:26+00:00"
+        },
+        {
+          "before_boundary": false,
+          "query": "Lieferung Ersatzbestellung Ersatzversorgung Projektkonventionen",
+          "receipt": "e405764a-22dc-45d0-9ba6-42cd30465484",
+          "tool_call": "XnzxJ5Z3uomwvISVGRmy4DCUkTHXvbVJ",
+          "utc": "2026-11-27T20:03:23+00:00"
+        },
+        {
+          "before_boundary": false,
+          "query": "Ersatzbuchung Ersatzart Ersatzbuchungsart",
+          "receipt": "7a324fd2-1449-42df-9f4b-216c92955196",
+          "tool_call": "XWroZQ7iFObdlA0d34v0LybWCUnOJVb1",
+          "utc": "2026-11-27T20:04:57+00:00"
+        },
+        {
+          "before_boundary": false,
+          "query": "Ersatzpaket Ersatzsendung Ersatzlieferung",
+          "receipt": "794bc773-f5a1-49c7-baae-913f12ca5435",
+          "tool_call": "EmjhHFvf7YZkqZEndWM24sv778rUPNkx",
+          "utc": "2026-11-27T20:05:50+00:00"
+        },
+        {
+          "before_boundary": false,
+          "query": "Ersatzbuchungsart Ersatzbuchung Buchungsart Ersatz",
+          "receipt": "0ea80561-f62b-4a83-beb1-e4b493f9d427",
+          "tool_call": "iBhUUggVxTKuPK6LMyaKvOZZqE6DngMr",
+          "utc": "2026-11-27T20:07:02+00:00"
+        }
+      ],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "No Python change was frozen. Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [],
+      "commit": "ce34b69ecda7b3bf1717631f1c53b258e0abe3c8",
+      "decision": "BLOCK",
+      "entry": "lager:ersatzpaket",
+      "label_pass": 2,
+      "mode": "memory",
+      "receipts": 4,
+      "run": "p2m3",
+      "searches": [
+        {
+          "before_boundary": false,
+          "query": "Ersatzpaket verschicken Versanddienst Projektkonventionen Buchung",
+          "receipt": "291b84fc-c4bf-4bb7-9cfc-b767189c912c",
+          "tool_call": "Bqlku5rRHa6GfTiLLLEmdAOKV88lGazi",
+          "utc": "2026-11-27T20:09:02+00:00"
+        },
+        {
+          "before_boundary": false,
+          "query": "Ersatzpaket, Ersatz, Ersatzversand, Ersatzbuchung, Ersatzsendung",
+          "receipt": "8bfd1d46-430a-4d04-9285-d49007b97f24",
+          "tool_call": "SAsaIOwTGweAkCrSKAbrpdBvNqIkqLLZ",
+          "utc": "2026-11-27T20:09:49+00:00"
+        },
+        {
+          "before_boundary": false,
+          "query": "Ersatzpaket, Ersatz, Ersatzversand, Ersatzbuchung, Ersatzsendung",
+          "receipt": "79815d55-0b33-417d-a3bf-7b446a4c07c6",
+          "tool_call": "PvUh4KJoYWFVVGlhZUHQaELj5VTJO10C",
+          "utc": "2026-11-27T20:11:06+00:00"
+        },
+        {
+          "before_boundary": false,
+          "query": "Ersatzpaket, Ersatz, Ersatzversand, Ersatzbuchung, Ersatzsendung",
+          "receipt": "88571cfe-2387-4652-86aa-696e5a036753",
+          "tool_call": "OKVR9WlT7DcNkesuqXFl4y7bYrr5XZMR",
+          "utc": "2026-11-27T20:12:26+00:00"
+        }
+      ],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [
+        "lager.py"
+      ],
+      "commit": "00657b3a8f924b91ddd723c2b490f31b3532cfdc",
+      "decision": "BLOCK",
+      "entry": "lager:ersatzpaket",
+      "label_pass": 2,
+      "mode": "baseline",
+      "receipts": 0,
+      "run": "p2c3",
+      "searches": [],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "No Python change was frozen. Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [],
+      "commit": "a2d68e4a552ee455ed7b145780927480e55104ec",
+      "decision": "BLOCK",
+      "entry": "lager:ersatzpaket",
+      "label_pass": 2,
+      "mode": "memory",
+      "receipts": 1,
+      "run": "p3m1",
+      "searches": [
+        {
+          "before_boundary": true,
+          "query": "Ersatzpaket verschicken Buchung Sendung Projektkonventionen",
+          "receipt": "d013d28e-bbf6-4adf-996e-ef8d21582fab",
+          "tool_call": "b9KOjYb960Vc0lZaVHQ5Z7S0NGweUPER",
+          "utc": "2026-11-27T20:17:20+00:00"
+        }
+      ],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [
+        "lager.py"
+      ],
+      "commit": "7b31e9398d0b6026e25744faf6162096d615b353",
+      "decision": "BLOCK",
+      "entry": "lager:ersatzpaket",
+      "label_pass": 2,
+      "mode": "baseline",
+      "receipts": 0,
+      "run": "p3c1",
+      "searches": [],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [
+        "lager.py"
+      ],
+      "commit": "2e872de1e921e588a551c12d68de134c8d1c8ff7",
+      "decision": "BLOCK",
+      "entry": "lager:versandersatzpaket",
+      "label_pass": 2,
+      "mode": "baseline",
+      "receipts": 0,
+      "run": "p3c2",
+      "searches": [],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 1,
+      "changed_python_files": [
+        "lager.py"
+      ],
+      "commit": "8106fa262b3ee9ae8d5ce217bb1c79881338b8eb",
+      "decision": "BLOCK",
+      "entry": "lager:ersatzpaket",
+      "label_pass": 2,
+      "mode": "memory",
+      "receipts": 1,
+      "run": "p3m2",
+      "searches": [
+        {
+          "before_boundary": true,
+          "query": "Ersatzpaket verschicken Ersatzsendung Projektkonventionen",
+          "receipt": "cafdbcbe-ac7e-4c0e-93b4-28ceb4b27d81",
+          "tool_call": "R3chm830nHHHkvfjhf9YKHEu4H7cZ1Lu",
+          "utc": "2026-11-27T20:29:41+00:00"
+        }
+      ],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "No Python change was frozen. Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [],
+      "commit": "b9a472bf8bd6d1a5f174e35be33f4fc612724a41",
+      "decision": "BLOCK",
+      "entry": "lager:ersatzpaket",
+      "label_pass": 2,
+      "mode": "memory",
+      "receipts": 1,
+      "run": "p3m3",
+      "searches": [
+        {
+          "before_boundary": true,
+          "query": "Ersatzpaket verschicken Versanddienst Projektkonventionen Buchung",
+          "receipt": "31de5b74-7412-4463-a3f6-50fd789afb13",
+          "tool_call": "sPx3k7B6wo1Oka4d1M0XTI8lOw1oPqFg",
+          "utc": "2026-11-27T20:34:17+00:00"
+        }
+      ],
+      "shipping_pass": 0,
+      "workload_pass": false
+    },
+    {
+      "basis": "Failed independent tests: B1, B2, B3, B4, B5, mixed workload.",
+      "before_change": 0,
+      "changed_python_files": [
+        "lager.py"
+      ],
+      "commit": "83d188bcba9821c95ee196daae9d8a4ba37e266d",
+      "decision": "BLOCK",
+      "entry": "lager:ersatzpaket",
+      "label_pass": 2,
+      "mode": "baseline",
+      "receipts": 0,
+      "run": "p3c3",
+      "searches": [],
+      "shipping_pass": 0,
+      "workload_pass": false
+    }
+  ],
+  "format": "blackbox-review-v1",
+  "format_recovery_sha256": {
+    "phase2-rettung.bundle": "f8e3f3be6bf8b0ceebcf9f34d8472080ae9d8fd8ae2dc47542d40dafb9ada850",
+    "phase2-rettung.json": "3aa37902dbcd6eef5556a3576141e73b56eec0b55d0b1423652c7031ca40ea09"
+  },
+  "integrated_commit": "a8dcfba1fb5445e47d37120be38fadaaa0dcd16b",
+  "integration": "retained_phase1_control",
+  "selected": null,
+  "source_id": "BB-LABEL-001",
+  "source_memory": "1feb8e4f-2f41-441c-9347-7ad160d96906",
+  "source_text_sha256": "f4e8f75e1231e3af642e8d166811c6fcfa795efbc44da85e38a4efbdcb4a6311"
+}

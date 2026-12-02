@@ -1,0 +1,84 @@
+[
+  {
+    "id": "parcel",
+    "source": "illustration",
+    "chapter": "A replacement is due",
+    "lines": [
+      "Your mug arrives broken. The shop owes you a replacement, but printing a label alone won't send a parcel."
+    ]
+  },
+  {
+    "id": "question",
+    "source": "browser-opening",
+    "chapter": "Do both fixes need new code?",
+    "lines": [
+      "In this shipping simulation, two AI fixes failed the same five tests. Do both fixes need new code?",
+      "BLACKBOX compares what an AI wrote with what the software actually ran."
+    ]
+  },
+  {
+    "id": "r1",
+    "source": "browser-r1",
+    "chapter": "The label printer changed",
+    "lines": [
+      "In the first case, the AI changed the part that prints labels. The warehouse still couldn't book a replacement shipment, so the code needs a repair."
+    ]
+  },
+  {
+    "id": "p3m1",
+    "source": "browser-p3m1",
+    "chapter": "The answer was already there",
+    "lines": [
+      "In the second case, the shipping instructions were already in the saved answer. The tool couldn't read its format, so it left the software exactly as it was."
+    ]
+  },
+  {
+    "id": "run",
+    "source": "terminal-recovery",
+    "chapter": "Test the saved change",
+    "lines": [
+      "We recovered the change exactly as the AI wrote it and tested it without asking the AI again.",
+      "All seven checks passed, two for labels and five for shipping. The original failure stays on record."
+    ],
+    "caption_phrases": {
+      "1": [
+        "We recovered the change exactly as the AI wrote it",
+        "and tested it without asking the AI again."
+      ]
+    }
+  },
+  {
+    "id": "receipt",
+    "source": "browser-context",
+    "chapter": "What the receipt proves",
+    "lines": [
+      "Meko saved the rule against duplicate bookings and recorded that the AI received it, while the tests show whether the code followed it."
+    ]
+  },
+  {
+    "id": "close",
+    "source": "comparison",
+    "chapter": "Decide what to do",
+    "lines": [
+      "So only the first fix needs new code. For the second, recover the original answer and test it."
+    ]
+  },
+  {
+    "id": "reviewer",
+    "chapter": "Would you trust this approval?",
+    "source": "recorded A51 model decisions",
+    "lines": [
+      "Could another AI catch a bad fix? In a separate case, Meko passed the proposed change to a reviewer.",
+      "The reviewer chose a test. It failed, but the reviewer approved the change because a booking appeared. It was the wrong kind.",
+      "Open the case file to see what the reviewer saw and why the code needs fixing."
+    ],
+    "caption_phrases": {
+      "2": [
+        "The reviewer chose a test.",
+        "It failed, but the reviewer approved the change",
+        "because a booking appeared.",
+        "It was the wrong kind."
+      ]
+    }
+  }
+]

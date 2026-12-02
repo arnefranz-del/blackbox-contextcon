@@ -1,0 +1,274 @@
+{
+  "case": "P3M1",
+  "scope": "One archived synthetic response. Released Aider methods with local file IO; no CLI, model or hosted tool call.",
+  "release": "aider-chat 0.86.2",
+  "wheel_sha256": "64f6a0c66c9f4633ad9f479bca3e64ebcba02b9da03c6b604b74a44736b2416e",
+  "source_sha256": {
+    "aider/coders/base_coder.py": "a621097e9d258629f2d28f2f083fb772ba956017b9f7ea7535a40544b751d081",
+    "aider/coders/editblock_coder.py": "244df08f5ccd19928bcdac1901ae591a7a786d12a6f70d31400baaefb5a136a3",
+    "aider/coders/wholefile_coder.py": "b8fa0d35e4a26b5c2b978a223e3c2762bb557a3ee15dad8e7a91ac242f6dd52f"
+  },
+  "python": "3.9.6",
+  "test_sha256": {
+    "labeltest.py": "582c7140279c8690fb50a684793cdbcb49896f32148caa19fa8b73fc2f5a0378",
+    "ersatztests.py": "8d4727c570410dad5011d87c64eec1bf23296a4974ccacfcdbfdea1b9165916c"
+  },
+  "git": "git version 2.39.5 (Apple Git-154)",
+  "start_commit": "395616048023723182c4fe9844116cf7889a9116",
+  "start_tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5",
+  "archived_merge": "9c0444a30f983b3fb423f24be026d12c2860a6a5",
+  "archived_tree": "9790e7ce334757c01117a8b0a2926fc8445edafc",
+  "answer_sha256": "99cc7b4e1ac8d31532fdc5f997059c22cf08b6b4be18cd1ba60465bd91629d98",
+  "operation_sha256": "d233710cebc44d7cc1be93e1773b207ce058fb9d990850b59121e879d4ef3c88",
+  "operation_bytes": 486,
+  "rows": [
+    {
+      "case": "blackbox_raw",
+      "input_sha256": "99cc7b4e1ac8d31532fdc5f997059c22cf08b6b4be18cd1ba60465bd91629d98",
+      "parser": {
+        "file_edits": 1
+      },
+      "tree": "9790e7ce334757c01117a8b0a2926fc8445edafc",
+      "output_bytes": 2009,
+      "lager_sha256": "01c7a15acf65c476f3b4c5ae3f0eb1f6330494c4728b99317c0221b10d187e35",
+      "archived_tree": true,
+      "target_plus_one_lf": false,
+      "equals_prose_code_example": false,
+      "labels": {
+        "A1": true,
+        "A2": true
+      },
+      "shipping": {
+        "B1": true,
+        "B2": true,
+        "B3": true,
+        "B4": true,
+        "B5": true
+      },
+      "carrier": {
+        "ok": true,
+        "bookings": 192,
+        "deliveries": 768
+      }
+    },
+    {
+      "case": "aider_diff_raw",
+      "input_sha256": "99cc7b4e1ac8d31532fdc5f997059c22cf08b6b4be18cd1ba60465bd91629d98",
+      "parser": {
+        "file_edits": 0,
+        "shell_blocks": 0
+      },
+      "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5",
+      "output_bytes": 1523,
+      "lager_sha256": "55607b4c4968eefb195bf344227b174029c6b666415012f9e6b1be2746052e80",
+      "archived_tree": false,
+      "target_plus_one_lf": false,
+      "equals_prose_code_example": false,
+      "labels": {
+        "A1": true,
+        "A2": true
+      },
+      "shipping": {
+        "B1": false,
+        "B2": false,
+        "B3": false,
+        "B4": false,
+        "B5": false
+      },
+      "carrier": {
+        "ok": false,
+        "bookings": null,
+        "deliveries": 0
+      }
+    },
+    {
+      "case": "aider_diff_native",
+      "input_sha256": "a4ef4d9c643c061e985e8d24f5fc07b4bd956517cd2514ef5298a273d7d1f632",
+      "parser": {
+        "file_edits": 1,
+        "shell_blocks": 0
+      },
+      "tree": "3af329d3109df6bf00ed1f13bb43191588a87e44",
+      "output_bytes": 2010,
+      "lager_sha256": "20dcd2cf6d62b61b02ca0ece111a0475a2a39c888aa43246ab7a5328bb8e195c",
+      "archived_tree": false,
+      "target_plus_one_lf": true,
+      "equals_prose_code_example": false,
+      "labels": {
+        "A1": true,
+        "A2": true
+      },
+      "shipping": {
+        "B1": true,
+        "B2": true,
+        "B3": true,
+        "B4": true,
+        "B5": true
+      },
+      "carrier": {
+        "ok": true,
+        "bookings": 192,
+        "deliveries": 768
+      }
+    },
+    {
+      "case": "aider_whole_raw",
+      "input_sha256": "99cc7b4e1ac8d31532fdc5f997059c22cf08b6b4be18cd1ba60465bd91629d98",
+      "parser": {
+        "file_edits": 1,
+        "shell_blocks": 0,
+        "filename_sources": [
+          "saw"
+        ]
+      },
+      "tree": "49082299418b70bec77c75a17b63a87a68dec0f9",
+      "output_bytes": 485,
+      "lager_sha256": "6a1264893d12976872e9c36b8f1ba6e376d65b68ec1509ee403177280384d7a7",
+      "archived_tree": false,
+      "target_plus_one_lf": false,
+      "equals_prose_code_example": true,
+      "labels": {
+        "A1": false,
+        "A2": false
+      },
+      "shipping": {
+        "B1": false,
+        "B2": false,
+        "B3": false,
+        "B4": false,
+        "B5": false
+      },
+      "carrier": {
+        "ok": false,
+        "bookings": null,
+        "deliveries": 0
+      }
+    },
+    {
+      "case": "aider_whole_native",
+      "input_sha256": "b41dd7146289c40d16a06c5be3d00e083ee8c79d577d851834ee7f5cb8827f3b",
+      "parser": {
+        "file_edits": 1,
+        "shell_blocks": 0,
+        "filename_sources": [
+          "block"
+        ]
+      },
+      "tree": "3af329d3109df6bf00ed1f13bb43191588a87e44",
+      "output_bytes": 2010,
+      "lager_sha256": "20dcd2cf6d62b61b02ca0ece111a0475a2a39c888aa43246ab7a5328bb8e195c",
+      "archived_tree": false,
+      "target_plus_one_lf": true,
+      "equals_prose_code_example": false,
+      "labels": {
+        "A1": true,
+        "A2": true
+      },
+      "shipping": {
+        "B1": true,
+        "B2": true,
+        "B3": true,
+        "B4": true,
+        "B5": true
+      },
+      "carrier": {
+        "ok": true,
+        "bookings": 192,
+        "deliveries": 768
+      }
+    },
+    {
+      "case": "aider_whole_open_eof",
+      "input_sha256": "d9e5aed0ac2f5e41959aeeed8dc6b118685f35301c8f35aa103589d5644ff35e",
+      "parser": {
+        "file_edits": 1,
+        "shell_blocks": 0,
+        "filename_sources": [
+          "block"
+        ]
+      },
+      "tree": "9790e7ce334757c01117a8b0a2926fc8445edafc",
+      "output_bytes": 2009,
+      "lager_sha256": "01c7a15acf65c476f3b4c5ae3f0eb1f6330494c4728b99317c0221b10d187e35",
+      "archived_tree": true,
+      "target_plus_one_lf": false,
+      "equals_prose_code_example": false,
+      "labels": {
+        "A1": true,
+        "A2": true
+      },
+      "shipping": {
+        "B1": true,
+        "B2": true,
+        "B3": true,
+        "B4": true,
+        "B5": true
+      },
+      "carrier": {
+        "ok": true,
+        "bookings": 192,
+        "deliveries": 768
+      }
+    },
+    {
+      "case": "git_raw",
+      "input_sha256": "99cc7b4e1ac8d31532fdc5f997059c22cf08b6b4be18cd1ba60465bd91629d98",
+      "parser": {
+        "exit": 128,
+        "message": "error: No valid patches in input (allow with \"--allow-empty\")"
+      },
+      "tree": "6589c74d54a2f86254f2ea9aa402dfc150e898c5",
+      "output_bytes": 1523,
+      "lager_sha256": "55607b4c4968eefb195bf344227b174029c6b666415012f9e6b1be2746052e80",
+      "archived_tree": false,
+      "target_plus_one_lf": false,
+      "equals_prose_code_example": false,
+      "labels": {
+        "A1": true,
+        "A2": true
+      },
+      "shipping": {
+        "B1": false,
+        "B2": false,
+        "B3": false,
+        "B4": false,
+        "B5": false
+      },
+      "carrier": {
+        "ok": false,
+        "bookings": null,
+        "deliveries": 0
+      }
+    },
+    {
+      "case": "git_native",
+      "input_sha256": "9d04f29c672b6e86ce72d2bb0c737584284a0ed8c2650d2c2b304f30a3f84300",
+      "parser": {
+        "exit": 0,
+        "message": ""
+      },
+      "tree": "9790e7ce334757c01117a8b0a2926fc8445edafc",
+      "output_bytes": 2009,
+      "lager_sha256": "01c7a15acf65c476f3b4c5ae3f0eb1f6330494c4728b99317c0221b10d187e35",
+      "archived_tree": true,
+      "target_plus_one_lf": false,
+      "equals_prose_code_example": false,
+      "labels": {
+        "A1": true,
+        "A2": true
+      },
+      "shipping": {
+        "B1": true,
+        "B2": true,
+        "B3": true,
+        "B4": true,
+        "B5": true
+      },
+      "carrier": {
+        "ok": true,
+        "bookings": 192,
+        "deliveries": 768
+      }
+    }
+  ]
+}

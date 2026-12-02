@@ -1,0 +1,6 @@
+{
+  "status": "retained_phase1_control",
+  "selected": null,
+  "current_demo_commit": "a8dcfba1fb5445e47d37120be38fadaaa0dcd16b",
+  "explanation": "No fully verified new memory candidate supported a merge. The tested Phase 1 demo is retained."
+}

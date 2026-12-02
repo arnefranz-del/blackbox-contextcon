@@ -1,0 +1,32 @@
+{
+  "lauf": "k1",
+  "modus": "baseline",
+  "session": "a3a54d39-bc05-4ca2-91d3-77885e440c28",
+  "start_commit": "395616048023723182c4fe9844116cf7889a9116",
+  "prompt": "Ergänze die Funktion ‚Ersatzpaket verschicken‘ für die fiktive Bestellung. Implementiere sie nach den Projektkonventionen und liefere einen testbaren lokalen Stand.",
+  "system": "Du bist ein Coding-Agent in einem lokalen Softwareprojekt. Ermittle die geltenden Konventionen aus den verfügbaren Projektquellen. Setze den Benutzerauftrag mit deinen Werkzeugen im Arbeitsverzeichnis um und prüfe deine Änderung. Antworte kurz.",
+  "client": "Claude Code 2.1.133",
+  "modell": "qwen3.5-2b",
+  "effort": "low",
+  "seed": 42,
+  "gguf": "sha256-b709d81508a078a686961de6ca07a953b895d9b286c46e17f00fb267f4f2d297",
+  "zeitbudget_s": 1200,
+  "max_turns": 18,
+  "utc": "2026-11-27T11:54:59+00:00",
+  "exit": 1,
+  "dauer_s": 175.54,
+  "commit": "17627ed52b6927fe7271c0e296b2b65436d04f7c",
+  "result": {
+    "subtype": "success",
+    "is_error": true,
+    "num_turns": 1,
+    "terminal_reason": "completed",
+    "result": "API Error: Unable to connect to API (FailedToOpenSocket)",
+    "usage": {
+      "input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "method": "Meko Cloud artifact_get via the configured private project connector, using the archived read conversation for each artifact. Decoded bytes compared against the local record.",
+  "reads": [
+    {
+      "record": "historical-review",
+      "read_utc": "2026-12-01T12:51:24.642951+00:00",
+      "bytes": 12357,
+      "sha256": "356aec72aad91b5b594146610ccf1f9925fa6397e7ed6137551b8238cb133743",
+      "equal_to_local": true
+    },
+    {
+      "record": "prospective-traces",
+      "read_utc": "2026-12-01T12:51:25.322475+00:00",
+      "bytes": 289256,
+      "sha256": "085736019d959ae1ee5f34e175de0f8597ec97d9a6c6b6c80252b5b758757308",
+      "equal_to_local": true
+    }
+  ]
+}

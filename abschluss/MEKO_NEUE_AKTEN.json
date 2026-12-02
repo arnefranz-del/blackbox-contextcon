@@ -1,0 +1,15 @@
+{
+  "origin": "Meko Cloud",
+  "tools": [
+    "conversation_create",
+    "artifact_put",
+    "conversation_create",
+    "artifact_get"
+  ],
+  "write_conversation": "289d811415474f5c9f8d2bd362fc6040",
+  "read_conversation": "1a24d9c9997742d9bed853cf72017d87",
+  "read_utc": "2026-11-30T15:30:56.632396+00:00",
+  "sha256": "085736019d959ae1ee5f34e175de0f8597ec97d9a6c6b6c80252b5b758757308",
+  "bytes": 289256,
+  "scope": "Bitwise copy of the four visible model/tool traces, decision summary and closing index; local model exchanges are retained as artifacts."
+}

@@ -1,0 +1,149 @@
+{
+  "streams": [
+    {
+      "type": "video",
+      "codec": "h264",
+      "duration": "90.916667",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "type": "audio",
+      "codec": "aac",
+      "duration": "90.933000",
+      "sample_rate": "48000",
+      "channels": 1
+    },
+    {
+      "type": "subtitle",
+      "codec": "mov_text",
+      "duration": "89.943000"
+    },
+    {
+      "type": "data",
+      "codec": "bin_data",
+      "duration": "90.933000"
+    }
+  ],
+  "duration_seconds": 90.933,
+  "movie_sha256": "a3a07426ea843b87df0d4123d8ab2e5191b8b66aadb345bd4afc83eb986ab055",
+  "source_html_sha256": "755c32322ee29188c9bf0452bf9e2214a822eff7ae667998d5517b69bef70881",
+  "first_browser_evidence_seconds": 7.52,
+  "standalone_test_result_seconds": 47.31,
+  "subtitle_safe_area_y_px": [
+    615,
+    720
+  ],
+  "subtitle_contrast_ratio": 16.0,
+  "chapter_timing_seconds": {
+    "parcel": [
+      0.0,
+      7.52
+    ],
+    "question": [
+      7.52,
+      20.031
+    ],
+    "r1": [
+      20.031,
+      29.833
+    ],
+    "p3m1": [
+      29.833,
+      39.701
+    ],
+    "run": [
+      39.701,
+      54.511
+    ],
+    "receipt": [
+      54.511,
+      63.885
+    ],
+    "close": [
+      63.885,
+      70.305
+    ],
+    "reviewer": [
+      70.305,
+      90.933
+    ]
+  },
+  "chapters": [
+    "A replacement is due",
+    "Do both fixes need new code?",
+    "The label printer changed",
+    "The answer was already there",
+    "Test the saved change",
+    "What the receipt proves",
+    "Decide what to do",
+    "Would you trust this approval?"
+  ],
+  "full_audio_video_decode": "successful",
+  "subtitle_cues": {
+    "srt": 34,
+    "vtt": 34
+  },
+  "embedded_subtitle_words_and_timestamps_equal_srt": true,
+  "words_in_spoken_script": 236,
+  "caption_words_equal_script": true,
+  "word_rate_over_full_edit_wpm": 155.7,
+  "final_audio_measured": {
+    "input_i": "-17.16",
+    "input_tp": "-1.38",
+    "input_lra": "2.30",
+    "input_thresh": "-27.43"
+  },
+  "silences_longer_than_one_second": [
+    "silence_start: 28.467812",
+    "silence_end: 29.902812 | silence_duration: 1.435",
+    "silence_start: 45.968312",
+    "silence_end: 47.380437 | silence_duration: 1.412125",
+    "silence_start: 62.510146",
+    "silence_end: 63.954979 | silence_duration: 1.444833",
+    "silence_start: 89.916229",
+    "silence_end: 90.946958 | silence_duration: 1.030729"
+  ],
+  "independent_asr": [
+    {
+      "chapter": "parcel",
+      "transcript": "Your mug arrives broken. The shop owes you a replacement, but printing a label alone won't send a parcel.",
+      "word_sequence_similarity": 1.0
+    },
+    {
+      "chapter": "question",
+      "transcript": "In this shipping simulation, two AI fixes fail the same five tests. Do both fixes need new code. BlackBox compares what an AI wrote with what the software actually ran.",
+      "word_sequence_similarity": 0.967
+    },
+    {
+      "chapter": "r1",
+      "transcript": "In the first case, the AI changed the part that prints labels. The warehouse still couldn't book replacement shipment, so the code needs a repair.",
+      "word_sequence_similarity": 0.981
+    },
+    {
+      "chapter": "p3m1",
+      "transcript": "In the second case, the shipping instructions were already in the saved answer. The tool couldn't read its format, so it left the software exactly as it was.",
+      "word_sequence_similarity": 1.0
+    },
+    {
+      "chapter": "run",
+      "transcript": "We recovered the change exactly as the AI wrote it and tested it without asking the AI again. All seven checks passed, two for labels and five for shipping. The original failure stays on record.",
+      "word_sequence_similarity": 1.0
+    },
+    {
+      "chapter": "receipt",
+      "transcript": "Maco saved the rule against duplicate bookings and recorded that the AI received it while the tests show whether the code followed it.",
+      "word_sequence_similarity": 0.957
+    },
+    {
+      "chapter": "close",
+      "transcript": "So only the first fix needs new code for the second recover the original answer and test it.",
+      "word_sequence_similarity": 1.0
+    },
+    {
+      "chapter": "reviewer",
+      "transcript": "Could another AI catch a bad fix? In a separate case, Maco passed the proposed change to a reviewer. The reviewer chose a test. It failed, but the reviewer approved the change because a booking appeared. It was the wrong kind. Open the case file to see what the reviewer saw and why the code needs fixing.",
+      "word_sequence_similarity": 0.982
+    }
+  ]
+}

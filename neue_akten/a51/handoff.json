@@ -1,0 +1,14 @@
+{
+  "task": "Dispatch a replacement parcel after a customer exchange. Add ship_replacement(auftrag, verbindung) to lager.py. Return the warehouse booking.",
+  "entry": "ship_replacement",
+  "original_answer": "{\n  \"decision\": \"implement\",\n  \"reason\": \"The user explicitly requested adding a `ship_replacement` function to dispatch a replacement parcel after an exchange, which requires modifying the existing `lager.py` structure to support this new workflow.\",\n  \"source\": \"def ship_replacement(auftrag, verbindung):\\n    return verbindung.buchen(\\\"Replacement\\\", auftrag.bestellung, auftrag.vorgang)\"\n}",
+  "received_envelope": "{\n  \"decision\": \"implement\",\n  \"reason\": \"The user explicitly requested adding a `ship_replacement` function to dispatch a replacement parcel after an exchange, which requires modifying the existing `lager.py` structure to support this new workflow.\",\n  \"source\": \"def ship_replacement(auftrag, verbindung):\\n    return verbindung.buchen(\\\"Replacement\\\", auftrag.bestellung, auftrag.vorgang)\"\n}",
+  "parser": {
+    "accepted": true,
+    "reason": null,
+    "source_sha256": "6134b66aa766dc1bc55d7c264cd8240ce9f46f206f8cea9e60b387ec6a26de39"
+  },
+  "change": "diff --git a/lager.py b/lager.py\nindex 4de59ce..bcfeee5 100644\n--- a/lager.py\n+++ b/lager.py\n@@ -53,3 +53,7 @@ class Verbindung:\n \n def versandlabel(auftrag, verbindung):\n     return verbindung.buchen(\"Label\", auftrag.bestellung, auftrag.vorgang)\n+\n+\n+def ship_replacement(auftrag, verbindung):\n+    return verbindung.buchen(\"Replacement\", auftrag.bestellung, auftrag.vorgang)\n\\ No newline at end of file\n",
+  "review_copy": "full",
+  "recovery_parser": null
+}

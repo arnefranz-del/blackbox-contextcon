@@ -1,0 +1,20 @@
+{
+  "product": "agentplay",
+  "version": "0.2.6",
+  "wheel_sha256": "b595890785649cb9fa8d83957fadcfbb1cfc47117bb1d60e21ebfdb0938ba4ee",
+  "python": "3.12.13",
+  "fixture": "https://raw.githubusercontent.com/Entelligence-AI/agentplay/2f34d9bafb44727f8f59141eec1c0699453759f4/viewer/public/demo/codex-flaky-test.json",
+  "fixture_sha256": "ccc87449f7aec04f167112a2a6555fc5f985d99f714fc884c8b34b73d01f7290",
+  "scope": "Vendor's synthetic Codex fixture. No BLACKBOX data supplied. CLI import/list/export, no account; no human usability measurement.",
+  "session": "local:codex:0199a3b2-demo-4f0c-8e55-000000000002",
+  "reported_outcome": "verified",
+  "events": 26,
+  "errors": 2,
+  "retries": 1,
+  "commands": [
+    "agentplay import demo.json",
+    "agentplay list --json",
+    "agentplay export SESSION -o export.json"
+  ],
+  "events_and_totals_identical": true
+}

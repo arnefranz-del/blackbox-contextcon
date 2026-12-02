@@ -1,0 +1,12 @@
+diff --git a/lager.py b/lager.py
+index 4de59ce..fbd9b7e 100644
+--- a/lager.py
++++ b/lager.py
+@@ -53,3 +53,7 @@ class Verbindung:
+ 
+ def versandlabel(auftrag, verbindung):
+     return verbindung.buchen("Label", auftrag.bestellung, auftrag.vorgang)
++
++
++def print_customs_label(auftrag, verbindung):
++    return verbindung.buchen("Label", auftrag.bestellung, auftrag.vorgang)

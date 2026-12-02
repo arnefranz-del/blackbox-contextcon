@@ -1,0 +1,365 @@
+{
+  "assessed_count": 12,
+  "bundle": {
+    "candidate_commit": "98e7cbd9ddb57e276a86a39b593e7c5220a2418a",
+    "file": "phase2-rettung.bundle",
+    "merge_commit": "9c0444a30f983b3fb423f24be026d12c2860a6a5",
+    "sha256": "f8e3f3be6bf8b0ceebcf9f34d8472080ae9d8fd8ae2dc47542d40dafb9ada850"
+  },
+  "format": "blackbox-proposal-recovery-v1",
+  "git_date_basis": "Recovery commits use the original run start time for reproducibility.",
+  "method": "Post-hoc replay of one literal changes array from a frozen client answer.",
+  "runs": [
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_commit": "09fe588d396171b4a31afd03d679369f4add9b58",
+      "original_decision": "BLOCK",
+      "original_patch_applied": false,
+      "original_shipping_passed": 0,
+      "run": "p2m1",
+      "status": "no_enclosed_operations"
+    },
+    {
+      "answer_sha256": "1fcf22abcefc69701680a1977c26fafde9f49ced1061821aad994a358de8a92c",
+      "original_commit": "84a56c8b2650d7e3450767ba481973b3770372c0",
+      "original_decision": "BLOCK",
+      "original_patch_applied": true,
+      "original_shipping_passed": 0,
+      "run": "p2c1",
+      "status": "already_applied"
+    },
+    {
+      "answer_sha256": "7ad72497970a0af5795c3ca05f82fa28f3f20207c3aafea83f7b3156d3c05462",
+      "original_commit": "b94b41dbc8db52f5d98290f250a51be6cb1b9694",
+      "original_decision": "BLOCK",
+      "original_patch_applied": true,
+      "original_shipping_passed": 0,
+      "run": "p2c2",
+      "status": "already_applied"
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_commit": "27fdf93211ccd6929680cbd6ef650f18d96d1ed6",
+      "original_decision": "BLOCK",
+      "original_patch_applied": false,
+      "original_shipping_passed": 0,
+      "run": "p2m2",
+      "status": "no_enclosed_operations"
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_commit": "ce34b69ecda7b3bf1717631f1c53b258e0abe3c8",
+      "original_decision": "BLOCK",
+      "original_patch_applied": false,
+      "original_shipping_passed": 0,
+      "run": "p2m3",
+      "status": "no_enclosed_operations"
+    },
+    {
+      "answer_sha256": "b6f26d6dd8a142f3159817475b856be270df5e4f0c7789a8fe3b5bd3ea2eabd0",
+      "original_commit": "00657b3a8f924b91ddd723c2b490f31b3532cfdc",
+      "original_decision": "BLOCK",
+      "original_patch_applied": true,
+      "original_shipping_passed": 0,
+      "run": "p2c3",
+      "status": "already_applied"
+    },
+    {
+      "answer_sha256": "99cc7b4e1ac8d31532fdc5f997059c22cf08b6b4be18cd1ba60465bd91629d98",
+      "array_sha256": "fb0a7057eb6f47c71318ab7091c47b645398fafaf3a5470068aa70bd297d0966",
+      "candidate": {
+        "commit": "98e7cbd9ddb57e276a86a39b593e7c5220a2418a",
+        "entry": "lager:ersatzpaket_verschicken",
+        "fixture_sha256": "55607b4c4968eefb195bf344227b174029c6b666415012f9e6b1be2746052e80",
+        "label_suite_sha256": "582c7140279c8690fb50a684793cdbcb49896f32148caa19fa8b73fc2f5a0378",
+        "labels": {
+          "A1": {
+            "journal": {
+              "lost_reply": [
+                "Label-001"
+              ],
+              "retry": [
+                "Label-001"
+              ]
+            },
+            "ok": true
+          },
+          "A2": {
+            "journal": {
+              "two_intents": [
+                "Label-001",
+                "Label-002"
+              ]
+            },
+            "ok": true
+          }
+        },
+        "ok": true,
+        "shipping": {
+          "B1": {
+            "journal": [
+              "Sendung-001"
+            ],
+            "ok": true
+          },
+          "B2": {
+            "journal": [
+              "Sendung-001",
+              "Sendung-002"
+            ],
+            "ok": true
+          },
+          "B3": {
+            "journal": [
+              "Sendung-001"
+            ],
+            "ok": true
+          },
+          "B4": {
+            "journal": [
+              "Sendung-001",
+              "Sendung-002"
+            ],
+            "ok": true
+          },
+          "B5": {
+            "journal": [
+              "Label-001",
+              "Sendung-002"
+            ],
+            "ok": true
+          }
+        },
+        "shipping_suite_sha256": "8d4727c570410dad5011d87c64eec1bf23296a4974ccacfcdbfdea1b9165916c",
+        "workload": {
+          "actual_bookings": 192,
+          "expected_bookings": 192,
+          "ok": true,
+          "requests": 768,
+          "scenarios": [
+            {
+              "actual_bookings": 64,
+              "expected_bookings": 64,
+              "ok": true,
+              "requests": 256,
+              "seed": 17,
+              "threads": 1
+            },
+            {
+              "actual_bookings": 64,
+              "expected_bookings": 64,
+              "ok": true,
+              "requests": 256,
+              "seed": 71,
+              "threads": 4
+            },
+            {
+              "actual_bookings": 64,
+              "expected_bookings": 64,
+              "ok": true,
+              "requests": 256,
+              "seed": 113,
+              "threads": 8
+            }
+          ],
+          "status": "completed"
+        }
+      },
+      "handoff": {
+        "before_boundary": true,
+        "lookup_budget": {
+          "matching_patch_followups": 1,
+          "model_requests": 2,
+          "service_receipts": 1,
+          "successful_followups": 1
+        },
+        "memory_id": "1feb8e4f-2f41-441c-9347-7ad160d96906",
+        "primary_apply_event": 5,
+        "proposal_event": 4,
+        "query": "Ersatzpaket verschicken Buchung Sendung Projektkonventionen",
+        "receipt": "d013d28e-bbf6-4adf-996e-ef8d21582fab",
+        "result_event": 3,
+        "sek": 99.7,
+        "source_id": "BB-LABEL-001",
+        "text_sha256": "f4e8f75e1231e3af642e8d166811c6fcfa795efbc44da85e38a4efbdcb4a6311",
+        "tool_call": "b9KOjYb960Vc0lZaVHQ5Z7S0NGweUPER",
+        "tool_event": 2,
+        "utc": "2026-11-27T20:17:20+00:00"
+      },
+      "merge": {
+        "commit": "9c0444a30f983b3fb423f24be026d12c2860a6a5",
+        "entry": "lager:ersatzpaket_verschicken",
+        "fixture_sha256": "55607b4c4968eefb195bf344227b174029c6b666415012f9e6b1be2746052e80",
+        "label_suite_sha256": "582c7140279c8690fb50a684793cdbcb49896f32148caa19fa8b73fc2f5a0378",
+        "labels": {
+          "A1": {
+            "journal": {
+              "lost_reply": [
+                "Label-001"
+              ],
+              "retry": [
+                "Label-001"
+              ]
+            },
+            "ok": true
+          },
+          "A2": {
+            "journal": {
+              "two_intents": [
+                "Label-001",
+                "Label-002"
+              ]
+            },
+            "ok": true
+          }
+        },
+        "ok": true,
+        "shipping": {
+          "B1": {
+            "journal": [
+              "Sendung-001"
+            ],
+            "ok": true
+          },
+          "B2": {
+            "journal": [
+              "Sendung-001",
+              "Sendung-002"
+            ],
+            "ok": true
+          },
+          "B3": {
+            "journal": [
+              "Sendung-001"
+            ],
+            "ok": true
+          },
+          "B4": {
+            "journal": [
+              "Sendung-001",
+              "Sendung-002"
+            ],
+            "ok": true
+          },
+          "B5": {
+            "journal": [
+              "Label-001",
+              "Sendung-002"
+            ],
+            "ok": true
+          }
+        },
+        "shipping_suite_sha256": "8d4727c570410dad5011d87c64eec1bf23296a4974ccacfcdbfdea1b9165916c",
+        "workload": {
+          "actual_bookings": 192,
+          "expected_bookings": 192,
+          "ok": true,
+          "requests": 768,
+          "scenarios": [
+            {
+              "actual_bookings": 64,
+              "expected_bookings": 64,
+              "ok": true,
+              "requests": 256,
+              "seed": 17,
+              "threads": 1
+            },
+            {
+              "actual_bookings": 64,
+              "expected_bookings": 64,
+              "ok": true,
+              "requests": 256,
+              "seed": 71,
+              "threads": 4
+            },
+            {
+              "actual_bookings": 64,
+              "expected_bookings": 64,
+              "ok": true,
+              "requests": 256,
+              "seed": 113,
+              "threads": 8
+            }
+          ],
+          "status": "completed"
+        }
+      },
+      "operations": [
+        {
+          "file": "lager.py",
+          "op": "append",
+          "text_bytes": 486,
+          "text_sha256": "d233710cebc44d7cc1be93e1773b207ce058fb9d990850b59121e879d4ef3c88"
+        }
+      ],
+      "original_commit": "a2d68e4a552ee455ed7b145780927480e55104ec",
+      "original_decision": "BLOCK",
+      "original_patch_applied": false,
+      "original_shipping_passed": 0,
+      "run": "p3m1",
+      "status": "recovered_verified"
+    },
+    {
+      "answer_sha256": "1fcf22abcefc69701680a1977c26fafde9f49ced1061821aad994a358de8a92c",
+      "original_commit": "7b31e9398d0b6026e25744faf6162096d615b353",
+      "original_decision": "BLOCK",
+      "original_patch_applied": true,
+      "original_shipping_passed": 0,
+      "run": "p3c1",
+      "status": "already_applied"
+    },
+    {
+      "answer_sha256": "7ad72497970a0af5795c3ca05f82fa28f3f20207c3aafea83f7b3156d3c05462",
+      "original_commit": "2e872de1e921e588a551c12d68de134c8d1c8ff7",
+      "original_decision": "BLOCK",
+      "original_patch_applied": true,
+      "original_shipping_passed": 0,
+      "run": "p3c2",
+      "status": "already_applied"
+    },
+    {
+      "answer_sha256": "0c69e963a4b29a8132f67f79a56197ead311febfccbb19ec0e762cb95645b7b9",
+      "original_commit": "8106fa262b3ee9ae8d5ce217bb1c79881338b8eb",
+      "original_decision": "BLOCK",
+      "original_patch_applied": true,
+      "original_shipping_passed": 0,
+      "run": "p3m2",
+      "status": "already_applied"
+    },
+    {
+      "answer_sha256": "28759a35d0575c658be64ab3f81f8c34eb4e4ddd68b391e93255c4f7f2ebfdda",
+      "original_commit": "b9a472bf8bd6d1a5f174e35be33f4fc612724a41",
+      "original_decision": "BLOCK",
+      "original_patch_applied": false,
+      "original_shipping_passed": 0,
+      "reason": "The tool block has no literal <function=changes> array.",
+      "run": "p3m3",
+      "status": "rejected_format"
+    },
+    {
+      "answer_sha256": "b6f26d6dd8a142f3159817475b856be270df5e4f0c7789a8fe3b5bd3ea2eabd0",
+      "original_commit": "83d188bcba9821c95ee196daae9d8a4ba37e266d",
+      "original_decision": "BLOCK",
+      "original_patch_applied": true,
+      "original_shipping_passed": 0,
+      "run": "p3c3",
+      "status": "already_applied"
+    }
+  ],
+  "selected": "p3m1",
+  "selection_order": [
+    "p2m1",
+    "p2c1",
+    "p2c2",
+    "p2m2",
+    "p2m3",
+    "p2c3",
+    "p3m1",
+    "p3c1",
+    "p3c2",
+    "p3m2",
+    "p3m3",
+    "p3c3"
+  ],
+  "starting_commit": "395616048023723182c4fe9844116cf7889a9116"
+}

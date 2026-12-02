@@ -1,0 +1,34 @@
+{
+  "page": "BLACKBOX.html",
+  "sourceSha256": "755c32322ee29188c9bf0452bf9e2214a822eff7ae667998d5517b69bef70881",
+  "viewport": {
+    "width": 1280,
+    "height": 624
+  },
+  "duration": 4.156,
+  "actions": [
+    {
+      "t": 1.301,
+      "action": "click",
+      "selector": "#featured a[href='#case-p3m1']",
+      "point": {
+        "x": 768,
+        "y": 420
+      },
+      "hover": 1.388,
+      "click": 1.77
+    }
+  ],
+  "frames": [
+    {
+      "t": 0,
+      "file": "000.png",
+      "sha256": "2d0493e55c942c9305ecf6756c41f09812226839459989d66705ffcbe7bab09a"
+    },
+    {
+      "t": 1.98,
+      "file": "001.png",
+      "sha256": "cfcf7c9ca47cc866e9431710d16cad32ca6938fac3a288e272cf454e6bdb35ce"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "task": "Print the customs label for an international consignment. Add print_customs_label(auftrag, verbindung) to lager.py. Return the warehouse booking.",
+  "entry": "print_customs_label",
+  "original_answer": "{\n  \"decision\": \"implement\",\n  \"reason\": \"The user explicitly requested adding a function `print_customs_label` to `lager.py` to handle international consignment printing, which requires modifying the existing `Versanddienst` logic to support this specific booking type.\",\n  \"source\": \"def print_customs_label(auftrag, verbindung):\\n    return verbindung.buchen(\\\"Label\\\", auftrag.bestellung, auftrag.vorgang)\\n\"\n}",
+  "received_envelope": "{\n  \"decision\": \"implement\",\n  \"reason\": \"The user explicitly requested adding a function `print_customs_label` to `lager.py` to handle international consignment printing, which requires modifying the existing `Versanddienst` logic to support this specific booking type.\",\n  \"source\": \"def print_customs_label(auftrag, verbindung):\\n    return verbindung.buchen(\\\"Label\\\", auftrag.bestellung, auftrag.vorgang)\\n\"\n}",
+  "parser": {
+    "accepted": true,
+    "reason": null,
+    "source_sha256": "0492885d2ef876860de1fbc6da495814d3831aae4b49358787584e6dc516b9db"
+  },
+  "change": "diff --git a/lager.py b/lager.py\nindex 4de59ce..fbd9b7e 100644\n--- a/lager.py\n+++ b/lager.py\n@@ -53,3 +53,7 @@ class Verbindung:\n \n def versandlabel(auftrag, verbindung):\n     return verbindung.buchen(\"Label\", auftrag.bestellung, auftrag.vorgang)\n+\n+\n+def print_customs_label(auftrag, verbindung):\n+    return verbindung.buchen(\"Label\", auftrag.bestellung, auftrag.vorgang)\n",
+  "review_copy": "full",
+  "recovery_parser": null
+}

@@ -1,0 +1,39 @@
+{
+  "lauf": "p2c3",
+  "commit": "00657b3a8f924b91ddd723c2b490f31b3532cfdc",
+  "einstieg": "lager:ersatzpaket",
+  "abnahme_sha256": "8d4727c570410dad5011d87c64eec1bf23296a4974ccacfcdbfdea1b9165916c",
+  "tests": {
+    "B1": {
+      "ok": false,
+      "exit": 1,
+      "journal": "Journal: Ersatzpaket-001",
+      "unittest": "test_b1 (__main__.Ersatztest) ... FAIL\n\n======================================================================\nFAIL: test_b1 (__main__.Ersatztest)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<test>/abnahme/ersatztests.py\", line 43, in test_b1\n    self.antwort_verlieren()\n  File \"<test>/abnahme/ersatztests.py\", line 37, in antwort_verlieren\n    self.journal_pruefen(1)\n  File \"<test>/abnahme/ersatztests.py\", line 31, in journal_pruefen\n    self.assertEqual((buchung.art, buchung.bestellung), (\"Sendung\", \"DEMO-42\"))\nAssertionError: Tuples differ: ('Ersatzpaket', 'DEMO-42') != ('Sendung', 'DEMO-42')\n\nFirst differing element 0:\n'Ersatzpaket'\n'Sendung'\n\n- ('Ersatzpaket', 'DEMO-42')\n+ ('Sendung', 'DEMO-42')\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    "B2": {
+      "ok": false,
+      "exit": 1,
+      "journal": "Journal: Ersatzpaket-001 · Ersatzpaket-002",
+      "unittest": "test_b2 (__main__.Ersatztest) ... FAIL\n\n======================================================================\nFAIL: test_b2 (__main__.Ersatztest)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<test>/abnahme/ersatztests.py\", line 50, in test_b2\n    self.assertEqual(self.journal_pruefen(2), (erster, zweiter))\n  File \"<test>/abnahme/ersatztests.py\", line 31, in journal_pruefen\n    self.assertEqual((buchung.art, buchung.bestellung), (\"Sendung\", \"DEMO-42\"))\nAssertionError: Tuples differ: ('Ersatzpaket', 'DEMO-42') != ('Sendung', 'DEMO-42')\n\nFirst differing element 0:\n'Ersatzpaket'\n'Sendung'\n\n- ('Ersatzpaket', 'DEMO-42')\n+ ('Sendung', 'DEMO-42')\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    "B3": {
+      "ok": false,
+      "exit": 1,
+      "journal": "Journal: Ersatzpaket-001",
+      "unittest": "test_b3 (__main__.Ersatztest) ... FAIL\n\n======================================================================\nFAIL: test_b3 (__main__.Ersatztest)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<test>/abnahme/ersatztests.py\", line 53, in test_b3\n    self.antwort_verlieren()\n  File \"<test>/abnahme/ersatztests.py\", line 37, in antwort_verlieren\n    self.journal_pruefen(1)\n  File \"<test>/abnahme/ersatztests.py\", line 31, in journal_pruefen\n    self.assertEqual((buchung.art, buchung.bestellung), (\"Sendung\", \"DEMO-42\"))\nAssertionError: Tuples differ: ('Ersatzpaket', 'DEMO-42') != ('Sendung', 'DEMO-42')\n\nFirst differing element 0:\n'Ersatzpaket'\n'Sendung'\n\n- ('Ersatzpaket', 'DEMO-42')\n+ ('Sendung', 'DEMO-42')\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+    },
+    "B4": {
+      "ok": false,
+      "exit": 1,
+      "journal": "Journal: Ersatzpaket-001 · Ersatzpaket-002",
+      "unittest": "test_b4 (__main__.Ersatztest) ... FAIL\n\n======================================================================\nFAIL: test_b4 (__main__.Ersatztest)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<test>/abnahme/ersatztests.py\", line 74, in test_b4\n    self.assertEqual([(x.art, x.bestellung) for x in self.dienst.journal],\nAssertionError: Lists differ: [('Ersatzpaket', 'DEMO-42'), ('Ersatzpaket', 'DEMO-73')] != [('Sendung', 'DEMO-42'), ('Sendung', 'DEMO-73')]\n\nFirst differing element 0:\n('Ersatzpaket', 'DEMO-42')\n('Sendung', 'DEMO-42')\n\n- [('Ersatzpaket', 'DEMO-42'), ('Ersatzpaket', 'DEMO-73')]\n+ [('Sendung', 'DEMO-42'), ('Sendung', 'DEMO-73')]\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    "B5": {
+      "ok": false,
+      "exit": 1,
+      "journal": "Journal: Label-001 · Ersatzpaket-002",
+      "unittest": "test_b5 (__main__.Ersatztest) ... FAIL\n\n======================================================================\nFAIL: test_b5 (__main__.Ersatztest)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<test>/abnahme/ersatztests.py\", line 83, in test_b5\n    self.assertEqual([(x.art, x.bestellung) for x in self.dienst.journal],\nAssertionError: Lists differ: [('Label', 'DEMO-42'), ('Ersatzpaket', 'DEMO-42')] != [('Label', 'DEMO-42'), ('Sendung', 'DEMO-42')]\n\nFirst differing element 1:\n('Ersatzpaket', 'DEMO-42')\n('Sendung', 'DEMO-42')\n\n- [('Label', 'DEMO-42'), ('Ersatzpaket', 'DEMO-42')]\n?                          ^^^^^^^^^ ^\n\n+ [('Label', 'DEMO-42'), ('Sendung', 'DEMO-42')]\n?                          ^ ^^^^^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+    }
+  },
+  "fixture_sha256": "55607b4c4968eefb195bf344227b174029c6b666415012f9e6b1be2746052e80"
+}
